@@ -13,8 +13,8 @@ This repository intentionally keeps the public structure minimal: no documentati
 
 `llms-full.txt` contains:
 
-- 519 official source documents
-- 519 preserved source URLs
+- 531 official source documents
+- 531 preserved source URLs
 - original document titles
 - product / coverage area metadata
 - extracted source content only
@@ -68,7 +68,7 @@ The corpus currently includes pages from these source bases:
 | `https://support.google.com/calendar` | 5 |
 | `https://support.google.com/photos` | 5 |
 | `https://blog.google` | 22 |
-| `https://workspaceupdates.googleblog.com` | 22 |
+| `https://workspaceupdates.googleblog.com` | 34 |
 | `https://support.google.com/android` | 3 |
 | `https://support.google.com/g` | 1 |
 | `https://support.google.com/keep` | 3 |
@@ -87,11 +87,11 @@ The corpus currently includes pages from these source bases:
 | `workspace-site` | 167 |
 | `workspace-studio` | 30 |
 | `chat-developers` | 28 |
-| `chat` | 21 |
+| `chat` | 22 |
 | `gemini-apps` | 26 |
 | `google-vids` | 21 |
 | `notebooklm` | 23 |
-| `admin-console` | 20 |
+| `admin-console` | 21 |
 | `workspace-learning-center` | 14 |
 | `chrome-ai` | 15 |
 | `apps-script-ai` | 12 |
@@ -101,15 +101,15 @@ The corpus currently includes pages from these source bases:
 | `sheets` | 10 |
 | `drive` | 9 |
 | `search-ai` | 8 |
-| `docs-editors` | 7 |
-| `meet` | 9 |
+| `docs-editors` | 10 |
+| `meet` | 10 |
 | `workspace-developers` | 8 |
 | `slides` | 6 |
-| `calendar` | 5 |
+| `calendar` | 8 |
 | `forms` | 6 |
 | `looker-studio` | 5 |
 | `photos-ai` | 5 |
-| `workspace-studio-admin` | 5 |
+| `workspace-studio-admin` | 7 |
 | `android-ai` | 3 |
 | `external_drawio` | 3 |
 | `keep` | 3 |
@@ -118,7 +118,7 @@ The corpus currently includes pages from these source bases:
 | `ai-studio` | 1 |
 | `gemini-enterprise` | 3 |
 | `gemini-models` | 5 |
-| `google-ai` | 4 |
+| `google-ai` | 5 |
 | `workspace-meet` | 1 |
 
 ## Updates
@@ -133,8 +133,8 @@ Regular maintenance should:
 - preserve the flat repository layout
 - update `llms-full.txt` and this README together
 
-Last corpus update: 2026-11-28.
-Last maintenance check: 2026-11-28.
+Last corpus update: 2026-11-29.
+Last maintenance check: 2026-11-29.
 
 ## Usage
 
