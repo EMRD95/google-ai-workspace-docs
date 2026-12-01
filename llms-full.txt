@@ -83196,3 +83196,38 @@ You can now compare .docx files directly in Google Docs without converting them 
 
 - Google Help: Compare documents in Google Docs
 - Google Help: Work with Microsoft Office files in Google Docs
+
+# Document 532: Schedule meetings with a default 5-minute buffer in Google Calendar
+Source URL: https://workspaceupdates.googleblog.com/2026/11/schedule-meetings-with-default-buffer-google-calendar.html
+Product area: calendar
+
+Back-to-back meetings can leave no time for a break in your day. To help you build in short breaks, we’re expanding the “Speedy meetings” setting in Google Calendar into new, per-calendar Event duration & buffer settings.
+
+Previously, Speedy meetings was an account-level setting that only shortened events by ending them early. Now, you can configure default event durations and meeting buffers per calendar, and choose whether new meetings on that calendar automatically start 5 minutes later or end 5 minutes earlier:
+
+- Start 5 minutes later: Automatically shifts the start time of new events 5 minutes later while keeping the standard end time. For example, a 30-minute meeting booked in a 9:00 AM slot is scheduled from 9:05 AM to 9:30 AM (25 minutes), and a 60-minute meeting is scheduled from 9:05 AM to 10:00 AM (55 minutes).
+- End 5 minutes earlier: Automatically ends new events 5 minutes earlier than the default duration (for example, 9:00 AM to 9:25 AM for a 30-minute slot, or 9:00 AM to 9:55 AM for a 60-minute slot). Users who previously had Speedy meetings enabled are automatically migrated to this option.
+- None: Schedules events for the full default duration with no buffer.
+
+Moving Event duration & buffer from a general account setting to an individual calendar setting makes it easier for executive assistants, delegates, and users managing multiple calendars to tailor defaults for each calendar they own or manage.
+
+## Getting started
+
+- Admins: Admins can configure a default event buffer (None, Start 5 minutes later, or End 5 minutes earlier) for their organization at the domain or Organizational Unit (OU) level in the Admin console under Apps > Google Workspace > Calendar > Calendar Interop management > Default event buffer. Users can override this default for each calendar they own. Visit the Help Center to learn more about setting default event durations and buffers for your organization.
+- End users: By default, calendars inherit the admin-configured default buffer (or None if no admin default is set). Users who previously enabled Speedy meetings will have End 5 minutes earlier selected by default. To configure a buffer for a specific calendar, go to Settings > Settings for my calendars > [Calendar name] > Event duration & buffer (available to users with Make changes and manage sharing permissions on that calendar).
+
+## Rollout pace
+
+- End user setting
+  - Rapid Release domains: Gradual rollout (up to 15 days for feature visibility) starting on Nov 16th, 2026
+  - Scheduled Release domains: Gradual rollout (up to 15 days for feature visibility) starting on Dec 11th, 2026
+- Admin setting
+  - Rapid & Scheduled Release domains: Gradual rollout (up to 15 days for feature visibility) starting on Dec 11th, 2026
+
+## Availability
+
+- Available to all Google Workspace customers, Workspace Individual subscribers, and users with personal Google accounts
+
+## Resources
+
+- Google Workspace Admin Help: Set default event duration and buffer for your organization

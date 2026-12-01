@@ -13,8 +13,8 @@ This repository intentionally keeps the public structure minimal: no documentati
 
 `llms-full.txt` contains:
 
-- 531 official source documents
-- 531 preserved source URLs
+- 532 official source documents
+- 532 preserved source URLs
 - original document titles
 - product / coverage area metadata
 - extracted source content only
@@ -68,7 +68,7 @@ The corpus currently includes pages from these source bases:
 | `https://support.google.com/calendar` | 5 |
 | `https://support.google.com/photos` | 5 |
 | `https://blog.google` | 22 |
-| `https://workspaceupdates.googleblog.com` | 34 |
+| `https://workspaceupdates.googleblog.com` | 35 |
 | `https://support.google.com/android` | 3 |
 | `https://support.google.com/g` | 1 |
 | `https://support.google.com/keep` | 3 |
@@ -105,7 +105,7 @@ The corpus currently includes pages from these source bases:
 | `meet` | 10 |
 | `workspace-developers` | 8 |
 | `slides` | 6 |
-| `calendar` | 8 |
+| `calendar` | 9 |
 | `forms` | 6 |
 | `looker-studio` | 5 |
 | `photos-ai` | 5 |
@@ -133,8 +133,8 @@ Regular maintenance should:
 - preserve the flat repository layout
 - update `llms-full.txt` and this README together
 
-Last corpus update: 2026-11-29.
-Last maintenance check: 2026-11-30.
+Last corpus update: 2026-12-01.
+Last maintenance check: 2026-12-01.
 
 ## Usage
 
