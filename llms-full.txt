@@ -83728,3 +83728,52 @@ Note: At launch this feature is available for English language meetings only.
 - Google Workspace Admin Help: Let Google Meet AI take notes for my users
 - Google Help: Record a video meeting
 - Google Help: "Take notes for me" in Google Meet
+
+# Document 546: December Workspace Drops: AI Inbox in Gmail, longer, sharper videos in Vids, one-prompt deck editing in Slides, and more
+Source URL: https://workspace.google.com/blog/product-announcements/december-workspace-drops-ai-inbox-in-gmail-longer-sharper-videos-in-vids-one-prompt-deck-editing-in-slides-and-more
+Product area: workspace-site
+
+# December Workspace Drops: AI Inbox in Gmail, longer, sharper videos in Vids, one-prompt deck editing in Slides, and more
+
+**Date:** December 2, 2026
+**Author:** The Google Workspace Team
+
+Between sifting through packed inboxes, perfecting decks, or creating quality videos on tight deadlines, daily busywork adds up fast. In this month’s Workspace Drops, we’re sharing new updates across Google Workspace to keep your work moving:
+
+- AI Inbox in Gmail is now available to Google Workspace Plus, Standard, and Starter business plans. We've introduced powerful new capabilities, including real-time updates and our new "Bundled for you" section.
+- More realistic, longer AI videos in Google Vids, now up to 15 seconds long.
+- Full-deck editing with Gemini in Google Slides to update layouts, talking points, and brand formatting across an entire presentation from one prompt.
+- Automated meeting recaps in Google Chat to turn live discussions into instant follow-ups without hunting for notes.
+- Migration of encrypted Microsoft 365 emails and sensitivity labels to help your IT teams move protected emails into Workspace while staying compliant with regulations.
+
+## Cut through inbox noise with AI Inbox in Gmail
+
+AI Inbox is now available to Google Workspace Plus, Standard, and Starter business plans in the U.S. (English only) across web and mobile apps. We've introduced powerful new capabilities, including real-time updates and our new "Bundled for you" section. This feature automatically groups recent messages into personalized categories (such as Newsletters, Promotions, Calendar Updates, and Document Shares), allowing you to archive them in a single click to effortlessly maintain a clean inbox. Learn more.
+
+AI Inbox in Gmail highlights Suggested to-dos and Topics to catch up on in a dedicated left-panel view.
+
+## Unlock richer visual storytelling in Vids and Slides
+
+Create longer, more realistic AI videos in Vids: Built with Gemini Omni 1.2 Flash, Vids now generates AI video clips up to 15 seconds with greater speaking realism and improved image reference quality. Google Workspace customers, as well as anyone with a Google account, can create up to three clips a month at no additional cost at vids.new (with SynthID watermarking), with higher limits available through the AI Expanded Access add-on for Workspace and Google AI plans. Learn more.
+
+Generate 15-second AI videos in Google Vids.
+
+Edit entire presentations from a single prompt in Google Slides: Preparing for an executive business review shouldn’t mean hours of slide-by-slide rework. With Gemini in Slides, you can now update specific slides or reshape an entire deck all at once. Ground your prompt in Drive files to tailor talking points for leadership, distill text-heavy slides into a crisp summary, or align every slide to your brand template. Every slide stays natively editable, backed by a summary of changes, undo capability, and version history, so you stay in control throughout. Learn more.
+
+Use one prompt in Google Slides to reformat layouts, rewrite talking points, and enforce brand consistency across an entire deck.
+
+## Keep momentum going after meetings in Chat
+
+Turn meetings into instant follow-ups with automated recaps in Chat: Even the most impactful meetings can lose momentum when the call is over. After a Google Meet call using “Take notes for me,” Gemini now automatically posts a recap card into the associated discussion in Chat. Recaps include a summary, key decisions, assigned next steps, and links to full notes, transcripts, and recordings. Recaps arrive silently without adding unread messages for you to sift through, and can be deleted from the thread without affecting the saved notes doc in Drive. Learn more.
+
+Automated meeting recaps appear silently in Google Chat after a call, with key decisions, action items, and links to full notes.
+
+## Admin and security spotlight: Keep encryption and sensitivity labels intact when migrating from Microsoft 365
+
+Move encrypted Microsoft 365 emails with Workspace data import: Your IT teams can migrate Microsoft Information Protection (MIP)-encrypted emails from Exchange Online to Gmail without altering your source data, and can opt to decrypt them automatically during the move.
+
+Preserve Microsoft sensitivity labels automatically during migration: You can map sensitivity labels from Microsoft Purview Information Protection to Workspace classification labels. This allows data import to automatically apply labels to emails during migration, so your Workspace data loss prevention (DLP) rules apply from day one. Learn more about migrating from Microsoft 365.
+
+Preserve Microsoft sensitivity labels automatically in Workspace
+
+These updates are rolling out to Google Workspace customers now. Learn more about unlocking the power of generative AI with Workspace. Want to chat about these features or show off what you’ve built? Join our Workspace Discord community.
