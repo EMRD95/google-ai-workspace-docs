@@ -9,7 +9,7 @@ This repository is reduced to two LLM ingestion files:
 
 `llms-full.txt` contains the complete merged archive:
 
-- 546 official source documents
+- 548 official source documents
 - 37 coverage areas
 - all source URLs preserved
 - product area preserved per document
