@@ -84087,3 +84087,37 @@ Large tool catalogs: Start with a small set of tools and add more as the task ne
 Mid-conversation system instructions carry no separate fee. Tokens in system_input steps are billed at the standard input token rates for the model you call. Earlier turns remain eligible for cached-token rates when rules or tools change.
 
 Mid-conversation system instructions are available in public preview across all Gemini 4 models in the Interactions API (through v1beta endpoint), in the Gemini API. Support for Gemini Enterprise Agent Platform to come soon.
+
+# Document 549: Use file upload questions in Google Forms stored in shared drives
+Source URL: https://workspaceupdates.googleblog.com/2026/12/use-file-upload-questions-in-google-forms-stored-in-shared-drives.html
+Product area: forms
+
+File upload questions in Google Forms now work for forms stored in shared drives. Previously, file upload questions were only available for forms in My Drive, so teams that keep their work in shared drives had to keep forms that collect files elsewhere. Now, teams can collect files—like applications, invoices, or project documents—directly in the shared drive where they already work.
+
+- Files stay with your team: Uploaded files are saved in the same shared drive as the form, so they belong to your team rather than an individual and stay accessible as people join or leave.
+- Automatic organization: Forms creates a folder for responses in the shared drive, with a sub-folder for each file upload question.
+- Streamlined intake processes: Use a form as the starting point for business processes such as vendor onboarding, document requests, or project submissions, with files landing directly in your team’s shared drive.
+- Who can add file upload questions: Form editors who can create folders in the shared drive can add file upload questions.
+
+If you move an existing form with file upload questions from My Drive to a shared drive, you should also move its file upload folder to the same shared drive to keep using it with the form. Otherwise, you’ll be prompted to restore the form, which creates new folders in the shared drive.
+
+### Getting started
+
+- Admins: There is no admin control for this feature.
+- End users: There is no end user setting for this feature. Visit the Help Center to learn more about File upload question in Google Forms.
+
+### Rollout pace
+
+- Rapid Release domains: Gradual rollout (up to 15 days for feature visibility) started on December 2, 2026
+- Scheduled Release domains: Gradual rollout (up to 15 days for feature visibility) starting on January 6, 2027
+
+### Availability
+
+- Business: Business Starter, Standard, and Plus
+- Enterprise: Enterprise Starter, Standard, and Plus
+- Education: Education Fundamentals, Standard, and Plus
+- Other Editions: Frontline Starter, Standard, and Plus; Essentials Starter, Essentials, Enterprise Essentials, and Enterprise Essentials Plus; Nonprofits
+
+### Resources
+
+- Google Help: File upload question
