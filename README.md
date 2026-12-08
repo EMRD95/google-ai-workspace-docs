@@ -13,8 +13,8 @@ This repository intentionally keeps the public structure minimal: no documentati
 
 `llms-full.txt` contains:
 
-- 549 official source documents
-- 549 preserved source URLs
+- 552 official source documents
+- 552 preserved source URLs
 - original document titles
 - product / coverage area metadata
 - extracted source content only
@@ -68,7 +68,7 @@ The corpus currently includes pages from these source bases:
 | `https://support.google.com/calendar` | 5 |
 | `https://support.google.com/photos` | 5 |
 | `https://blog.google` | 24 |
-| `https://workspaceupdates.googleblog.com` | 49 |
+| `https://workspaceupdates.googleblog.com` | 52 |
 | `https://support.google.com/android` | 3 |
 | `https://support.google.com/g` | 1 |
 | `https://support.google.com/keep` | 3 |
@@ -98,13 +98,13 @@ The corpus currently includes pages from these source bases:
 | `gmail` | 11 |
 | `youtube-ai` | 10 |
 | `appsheet` | 9 |
-| `sheets` | 12 |
+| `sheets` | 13 |
 | `drive` | 10 |
 | `search-ai` | 8 |
 | `docs-editors` | 10 |
 | `meet` | 16 |
 | `workspace-developers` | 8 |
-| `slides` | 6 |
+| `slides` | 7 |
 | `calendar` | 9 |
 | `forms` | 7 |
 | `looker-studio` | 5 |
@@ -116,7 +116,7 @@ The corpus currently includes pages from these source bases:
 | `maps-ai` | 4 |
 | `chrome-enterprise-ai` | 2 |
 | `ai-studio` | 1 |
-| `google-classroom` | 1 |
+| `google-classroom` | 2 |
 | `gemini-enterprise` | 3 |
 | `gemini-models` | 7 |
 | `google-ai` | 5 |
@@ -134,8 +134,8 @@ Regular maintenance should:
 - preserve the flat repository layout
 - update `llms-full.txt` and this README together
 
-Last corpus update: 2026-12-07.
-Last maintenance check: 2026-12-07.
+Last corpus update: 2026-12-08.
+Last maintenance check: 2026-12-08.
 
 ## Usage
 

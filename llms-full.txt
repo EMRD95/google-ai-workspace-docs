@@ -84121,3 +84121,118 @@ If you move an existing form with file upload questions from My Drive to a share
 ### Resources
 
 - Google Help: File upload question
+
+# Document 550: Sheets canvas is now available in 28 additional languages
+Source URL: https://workspaceupdates.googleblog.com/2026/12/sheets-canvas-is-now-available-in-28-additional-languages.html
+Product area: sheets
+
+Earlier this year, we introduced Sheets canvas, a Gemini-powered capability that turns your spreadsheet data into custom, interactive mini-apps using simple natural language prompts. Previously available in English, Sheets canvas is now expanding to 28 additional languages: Spanish, Portuguese, Japanese, Korean, Italian, French, German, Chinese Simplified, Dutch, Hebrew, Polish, Turkish, Czech, Indonesian, Malay, Swedish, Danish, Norwegian, Arabic, Finnish, Vietnamese, Ukrainian, Greek, Thai, Romanian, Russian, Catalan, and Hungarian.
+
+When you work with Sheets canvas in one of these languages:
+
+- You can describe the canvas you want in your preferred language.
+- The canvas is generated in the language of your prompt, including its titles, labels, and controls.
+- Dates, numbers, and currencies in the canvas follow your spreadsheet’s locale setting.
+- Your spreadsheet data appears as-is and is not translated.
+
+For example, a sales manager can ask Gemini, in Portuguese, to build an interactive pipeline dashboard, and a project lead can create a kanban board in Japanese. Plus, they can continue to iteratively refine the Sheets canvas with follow-up prompts in their preferred language.
+
+### Getting started
+
+- Admins: This feature will be available by default to users with Gemini in Sheets enabled. Visit the Help Center to learn more about managing access to Gemini features in Workspace services.
+- End users: You must have Workspace smart features enabled to use Sheets canvas. Sheets canvas appears when your Google Account language is set to English or one of the supported languages. To get started, describe the canvas you want to Gemini in Sheets in your preferred language. Visit the Help Center to learn more about creating a Sheets canvas.
+
+### Rollout pace
+
+- Rapid Release and Scheduled Release domains: Gradual rollout (up to 15 days for feature visibility) started on December 2, 2026
+
+### Availability
+
+- Business: Business Standard and Plus
+- Enterprise: Enterprise Standard and Plus
+- Consumer: Google AI Pro and Ultra
+- Education Add-ons: Google AI Pro for Education
+- Other Add-ons: AI Expanded Access
+
+Note: Creating and editing Sheets canvases is subject to per-user usage limits. See the Help Center for more information.
+
+### Resources
+
+- Google Workspace Admin Help: Set smart features & controls on or off for users
+- Google Help: Create a Sheets canvas
+- Google Workspace Updates Blog: Use Sheets canvas to visualize data in custom, interactive mini-apps
+
+# Document 551: View Student Information System assignment grades in Google Classroom analytics
+Source URL: https://workspaceupdates.googleblog.com/2026/12/view-student-information-system-assignment-grades-in-Google-Classroom-analytics.html
+Product area: google-classroom
+
+Building on existing OneRoster Student Information System (SIS) integrations in Google Classroom—which let educators import class rosters, co-teachers, grading categories, and grading periods, as well as export grades—Classroom can now automatically import assignment and grade data from supported SIS partners into Classroom analytics. Previously, Classroom analytics only reflected activity completed inside Classroom. With this update, educators can view imported SIS assignment names, categories, and scores alongside Classroom data, including assignments graded outside of Classroom.
+
+Because many assignments—such as paper tests, in-class labs, or scores from other tools—are graded directly in a school's Student Information System rather than in Classroom, teachers often have to switch between tools to see how students are doing. Bringing SIS assignment grades into Classroom saves educators time and reduces the manual work of pulling student performance data together across platforms to gain a fuller picture of student progress in one place.
+
+- Class analytics page: View a dedicated SIS average grade scorecard and use the adjustable Average grade column header in the course table to toggle between Classroom grades and imported SIS grades. Insights will also highlight notable student SIS grade patterns and trends.
+- Student profile page: Open the new SIS assignments tab to view details of individual assignment names, categories, and scores imported from your connected SIS.
+
+SIS assignment grade import is currently rolling out for institutions connected to Infinite Campus (with a Campus Learning license) or Skyward Qmlativ (with a OneRoster API license), with additional supported SIS partners planned in future updates. Imported SIS data is protected by Google Workspace for Education's enterprise-grade security and privacy controls.
+
+### Getting started
+
+Admins: If your domain has already connected Classroom to a supported SIS (Infinite Campus or Skyward Qmlativ), this feature will be ON by default for linked classes. To set up a new OneRoster connection, visit the Help Center to learn more about connecting Classroom to your Student Information System (SIS).
+
+End users:
+
+- Teachers: Once an admin has configured the SIS connection, primary teachers can link their class to their SIS course (unless already linked). Once linked, primary teachers and co-teachers will automatically see imported SIS assignment data within 24 hours. Visit the Help Center to learn more about importing data from your Student Information System (SIS) and Classroom analytics as a teacher.
+- Education leaders and support staff: If designated access by your admin, you will also see imported SIS assignment data in Classroom analytics when you visit a linked class. Visit the Help Center to learn more about visiting a class as an education leader or staff.
+
+### Rollout pace
+
+- SIS assignment grade import is currently rolling out for institutions connected to Infinite Campus (with a Campus Learning license) or Skyward Qmlativ (with a OneRoster API license), with additional supported SIS partners planned in future updates.
+
+### Availability
+
+- Education: Education Plus
+- Education Add-ons: Teaching and Learning
+
+### Resources
+
+- Google Help: Connect Classroom to your Student Information System (SIS)
+- Google Help: Import data from your Student Information System (SIS)
+- Google Help: Learn about Classroom analytics as a teacher
+- Google Help: FAQ for Student Information System (SIS) integration for teachers
+
+# Document 552: Now in beta: Directly edit client-side encrypted (CSE) Microsoft PowerPoint files in Google Slides
+Source URL: https://workspaceupdates.googleblog.com/2026/12/now-in-beta-directly-edit-client-side-encrypted-CSE-Microsoft-PowerPoint-files-in-Google-Slides.html
+Product area: slides
+
+Using Office Editing, eligible customers can now directly open, view, edit, and save client-side encrypted (CSE) Microsoft PowerPoint (.pptx) files in Google Slides. This release expands Microsoft Office interoperability for CSE, enabling teams to work on sensitive Microsoft PowerPoint files directly in Workspace while preserving their native format. With CSE, customers maintain control of their encryption keys, and their data remains indecipherable to third parties, including Google.
+
+With Office Editing for Slides with CSE, users can work seamlessly across Google Drive and Slides:
+
+- Open and edit directly in .pptx format: Open client-side encrypted PowerPoint files from Drive (by double-clicking an encrypted .pptx file or selecting "Open with > Google Slides"), or in Slides (by selecting “File > Open” and selecting an encrypted PowerPoint file.)
+- High-fidelity editing and commenting: Edit PowerPoint files within Workspace. Text, styling, tables, images, embedded shapes, and classic comments, with author attribution are automatically preserved across saves, reloads, copies, and exports.
+
+This feature is available through the CSE Office Interop beta program, which provides immediate access to CSE-compatible Office editing, import, export, and Vault/Takeout conversion capabilities across Workspace. Eligible Workspace admins can apply for the CSE Office Interop beta program today. For organizations already enrolled in the beta program, this feature is now available across their domains.
+
+### Getting started
+
+- Admins: Admins with eligible Workspace licenses can sign up for the CSE Office Interop beta program. We’ll provide more information on how to get started if you’re accepted. For organizations already enrolled in the beta program, this feature is ON by default.
+- End users: This feature is ON by default for users in domains enrolled in the CSE Office Interop beta program. Visit the Help Center to learn more about working with encrypted files in Drive, Docs, Sheets, and Slides.
+
+### Rollout pace
+
+- Rapid Release and Scheduled Release domains: Available now for customers previously accepted into the CSE Office Interop beta program, and upon acceptance into the beta for those who sign up in the future.
+
+### Availability
+
+- Enterprise: Enterprise Plus
+- Education: Education Standard and Plus
+- Other Editions: Frontline Plus, Assured Controls, Assured Controls Plus
+
+### Resources
+
+- Google Workspace Admin Help: About client-side encryption
+- Google Docs Editors Help: Get started with encrypted files in Drive, Docs, Sheets & Slides
+- Google Workspace Updates Blog: Now in beta: Import and convert your PowerPoint files to client-side encrypted Slides
+- Google Workspace Updates Blog: Available in beta: Convert your client-side encrypted Slides after a Vault or Takeout export
+- Google Workspace Updates Blog: Now in beta: Download client-side encrypted Google Slides
+- Beta Application: CSE Office Interop beta registration form
