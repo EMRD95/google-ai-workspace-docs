@@ -84236,3 +84236,141 @@ This feature is available through the CSE Office Interop beta program, which pro
 - Google Workspace Updates Blog: Available in beta: Convert your client-side encrypted Slides after a Vault or Takeout export
 - Google Workspace Updates Blog: Now in beta: Download client-side encrypted Google Slides
 - Beta Application: CSE Office Interop beta registration form
+
+# Document 553: Google Meet now supports sending 1080p HD video from Android-based meeting room hardware by Logitech
+Source URL: https://workspaceupdates.googleblog.com/2026/12/google-meet-now-supports-sending-1080p-HD-video-from-Android-based-meeting-room-hardware-by-Logitech.html
+Product area: meet
+
+We previously launched support for sending full HD video (1080p) in Meet from room hardware based on ChromeOS. We’re gradually extending that capability to Google Meet room hardware based on Android. This release brings full HD video to Android-based Logitech devices running Meet.
+
+Google Meet will use full HD when the additional resolution is needed for sharp video from the room, such as:
+
+- On large screens: When others in the call are viewing the room on large monitors or TVs with a layout that makes 1080p necessary, such as full-screen views in Spotlight mode, 1:1 calls or dual-screen rooms.
+- When someone pins your video: If a person in the meeting "pins" the room, Meet will send the highest available quality.
+- When the meeting is being recorded: Recorded meetings use full HD from the room for the saved meeting video.
+
+Full HD is available from devices that use a high-resolution camera and can handle the additional processing over a fast, stable internet connection. Meet will continue to automatically adjust video quality downwards if network constraints are detected to ensure a smooth meeting experience.
+
+This release introduces sending full HD video from the following devices:
+
+- Logitech Rally Board 65
+- Logitech Rally Bar 2
+- Logitech Rally Bar
+- Logitech Rally Bar Mini
+- Logitech Rally Bar Huddle
+
+### Getting started
+
+- Admins: There is no admin control for this feature.
+- End users: There is no end user setting for this feature; the upgrade happens seamlessly in the background when conditions are met.
+
+### Rollout pace
+
+- Rapid Release and Scheduled Release domains: Extended rollout (potentially longer than 15 days for feature visibility) starting on December 10, 2026
+
+### Availability
+
+- Available to all Google Workspace customers with Google Meet hardware devices
+
+### Resources
+
+- Google Meet Help: Learn how to view people in Google Meet
+- Google Meet Help: Pin or mute Google Meet participants
+- Google Meet hardware Help: Adjust your view of meeting participants in a Meet hardware room
+- Google Meet hardware Help: Google Meet hardware certification program for ChromeOS peripherals & devices
+- Google Workspace Admin Help: Prepare your network for Meet meetings & live streams
+- Google Workspace Updates Blog: Google Meet now supports high definition video for meeting recording and devices
+
+# Document 554: “Take notes for me” and meeting transcripts in Google Meet expand to 25 languages
+Source URL: https://workspaceupdates.googleblog.com/2026/12/take-notes-for-me-and-meeting-transcripts-in-Google-Meet-expand-to-25-languages.html
+Product area: meet
+
+Google Meet is expanding spoken language support for “Take notes for me” (for both virtual and in-person meetings), meeting transcripts, and Meet-generated captions in meeting recordings from 8 languages to 25 languages across web, mobile (Android and iOS), and Google Meet hardware, wherever each feature is supported.
+
+Previously, these features were available in English, French, German, Italian, Japanese, Korean, Portuguese (Brazil), and Spanish. Adding 17 new spoken languages, along with European Portuguese and regional variants for Arabic and Mandarin Chinese, enables global and distributed organizations across EMEA and APAC to capture meetings in the local languages their teams and customers naturally speak. Whether hosting regional team syncs, client consultations, or cross-office project reviews, participants can stay fully engaged in the discussion instead of taking manual notes, and receive structured summaries, action items, and searchable transcripts afterward.
+
+With this update, we’re adding support for Arabic (Egypt, Levant, Maghrebi, Peninsular Gulf, and United Arab Emirates), Chinese (Mandarin Simplified and Mandarin Traditional), Czech, Danish, Dutch, Finnish, Greek, Hebrew, Indonesian, Malay, Norwegian (Bokmål), Polish, Portuguese (Portugal, joining existing support for Brazil), Swedish, Thai, Turkish, Ukrainian, and Vietnamese.
+
+Please note a few important considerations regarding access and use of these features:
+
+- Language selection: Meeting hosts and participants can select one spoken language per meeting in Meet or Calendar settings, and automatic meeting artifacts match the host’s configured meeting language.
+- Notes format and length options: The Quick notes summary tab and the Longer notes length option remain available only in the 8 previously supported languages (English, French, German, Italian, Japanese, Korean, Portuguese (Brazil), and Spanish). Meetings conducted in the newly added languages generate Standard-length notes.
+- Recording on iOS: Users cannot initiate meeting recordings on iOS, though their speech is still captured and captioned when a recording is started on a supported device.
+
+### Getting started
+
+Admins: There is no new admin control for these additional languages, and availability follows your organization’s existing settings:
+
+- “Take notes for me”: ON by default for eligible Google Workspace editions (when Gemini features for Meet are enabled) and can be turned on or off at the domain, organizational unit (OU), or group level. Visit the Help Center to learn more about letting Google Meet AI take notes for your users.
+- Meeting transcripts: ON by default for most eligible editions (OFF by default for Education student licenses) and can be turned on or off. Visit the Help Center to learn more about turning meeting transcription on or off.
+- Automatic meeting artifacts: Admins can also configure default automatic notes and transcripts in the Admin console. Visit the Help Center to learn more about choosing automatic meeting artifact settings for your organization.
+
+End users: When enabled by your admin, the newly supported languages will automatically appear in the spoken language menu when starting or pre-configuring “Take notes for me” or meeting transcripts in Google Meet or Google Calendar. Visit the Help Center to learn more about using “Take notes for me” in Google Meet, adjusting Calendar & Meet settings for “Take notes for me”, and using Transcripts with Google Meet.
+
+### Rollout pace
+
+- Rapid Release and Scheduled Release domains: Gradual rollout (up to 15 days for feature visibility) starting on December 8, 2026
+
+### Availability
+
+- Business: Business Standard and Plus
+- Enterprise: Enterprise Standard and Plus
+- Education: Education Plus (meeting transcripts and recorded captions only)
+- Consumer: Google AI Pro and Ultra (“Take notes for me” only)
+- Other Editions: Frontline Plus (“Take notes for me”); Enterprise Essentials Plus and Individual (meeting transcripts and recorded captions only)
+- Education Add-ons: Google AI Pro for Education (“Take notes for me”); Teaching and Learning (meeting transcripts and recorded captions only)
+- Other Add-ons: AI Expanded Access and AI Ultra Access (“Take notes for me”)
+
+### Resources
+
+- Google Workspace Admin Help: Let Google Meet AI take notes for my users
+- Google Workspace Admin Help: Turn meeting transcription on or off
+- Google Workspace Admin Help: Choose automatic meeting artifact settings for your organization
+- Google Workspace Admin Help: Google Workspace with Gemini language support
+- Google Help: “Take notes for me” in Google Meet
+- Google Help: Calendar & Meet settings for “Take notes for me”
+- Google Help: Use Transcripts with Google Meet
+- Google Help: Supported languages for Google Workspace with Gemini
+
+# Document 555: Google Pics upgrades to Nano Banana 3 with layer editing, one-click image tools, and visual inspiration
+Source URL: https://workspaceupdates.googleblog.com/2026/12/google-pics-upgrades-to-nano-banana-3-with-layer-editing-one-click-image-tools-and-visual-inspiration.html
+Product area: google-ai
+
+Starting today, we’re beginning to upgrade Google Pics to Nano Banana 3, as well as introducing layer-based precision editing, transparent backgrounds, and a rich gallery of inspiration you can remix. These improvements will benefit users across the standalone Pics app and Google Drive integration, with most editing features also available in Slides and Docs integrations.
+
+Whether teams are building pitch decks in Google Slides, illustrating proposals in Google Docs, working with assets in Google Drive, or crafting invites or headshots in the Google Pics standalone app, Nano Banana 3 gives users finer creative control without switching tools.
+
+Key improvements include:
+
+- Image generation and editing with our best image model yet: Create crisp visuals and make multi-turn edits that hold up with greater consistency, improved text rendering, and natural lighting across iterations.
+- Inspiration gallery: Start quickly from a curated library of remixable examples that can be edited directly or used as style references.
+- Object editing: For quick edits, remove or replace objects within an image with a single click. We’ve also added image reference support for local edits.
+- Editing with layers: For greater control, detach objects in a visual as independent layers. Layers can be moved, resized, rotated, and cropped in real time. Prompt on layers without impacting the rest of your image, and easily add additional layers to the canvas. Then use Nano Banana 3 to blend layers back into the scene for natural shadows, positioning, and lighting.
+- One-click background removal: Isolate subjects onto a transparent background in a single click so graphics, icons, and product visuals drop cleanly into presentations, documents, and marketing materials.
+
+### Getting started
+
+- Admins: There is no separate admin control for this update. Visit the Help Center to learn more.
+- End users: There is no end user setting for this feature. Visit the Help Center to learn more about using Google Pics.
+
+### Rollout pace
+
+- Rapid Release domains: Full rollout (1–3 days for feature visibility) starting on December 8, 2026
+- Scheduled Release domains: Full rollout (1–3 days for feature visibility) starting on December 15, 2026
+
+### Availability
+
+- Business: Business Standard and Plus
+- Enterprise: Enterprise Standard and Plus
+- Consumer: Google AI Pro and Ultra
+- Education Add-ons: Google AI Pro for Education
+- Other Add-ons: AI Expanded Access
+
+Nano Banana 3 is rolling out in all languages currently supported for generating images in Pics. New features are currently available only in English, with additional languages coming soon.
+
+### Resources
+
+- Google Workspace Admin Help: Turn Google Pics on or off for users
+- Google Help: Learn about Google Pics availability
+- Google Help: Get started with Google Pics
+- Keyword: Nano Banana 3 brings increased precision and control to your image creation
