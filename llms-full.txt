@@ -84374,3 +84374,44 @@ Nano Banana 3 is rolling out in all languages currently supported for generating
 - Google Help: Learn about Google Pics availability
 - Google Help: Get started with Google Pics
 - Keyword: Nano Banana 3 brings increased precision and control to your image creation
+
+# Document 556: View Gemini Notebook usage metrics in the Gemini reports dashboard in the Admin console
+Source URL: https://workspaceupdates.googleblog.com/2026/12/view-gemini-notebook-usage-metrics-in-the-Gemini-reports-dashboard-in-the-Admin-console.html
+Product area: admin-console
+
+Google Workspace administrators can now access usage metrics for Gemini Notebook in the Gemini reports dashboard in the Admin console, providing greater insights into how Gemini Notebook is adopted and used across their organizations. Building on audit logs for Gemini Notebook, this update introduces visibility into Gemini Notebook usage at both the organization level and the individual user level.
+
+Additional details
+
+Within Gemini reports, administrators can review Gemini Notebook activity across two views:
+
+- Org-level usage: In the “Gemini usage per interaction” table, view how many times and by how many unique users content was summarized or generated in Gemini Notebook, filtered by date range, organizational unit (OU), or group.
+- User-level usage: In the “Gemini app usage by user” table, view individual Gemini Notebook adoption levels alongside other Workspace apps—and export table or raw data—to identify high-adoption teams or users who could benefit from onboarding and training resources.
+
+For programmatic analysis, administrators can also query Gemini Notebook utilization events using the Admin SDK Reports API (under gemini_in_workspace_apps) or BigQuery log exports. Logged actions include:
+
+- classic_use_case_notebooklm_generate_chat_response: Generates a conversational response to a user’s query.
+- classic_use_case_notebooklm_generate_source_guide: Generates a source guide for a specific uploaded source when selected by the user.
+- classic_use_case_notebooklm_generate_studio_artifact: Generates a Studio artifact based on the user’s sources when initiated by the user.
+- classic_use_case_notebooklm_perform_source_discovery: Discovers potential source options based on user-inputted discovery parameters.
+- classic_use_case_notebooklm_generate_notebook_guide: Generates a notebook guide based on the user’s uploaded sources (logged as proactive background activity and not counted toward active usage totals).
+
+### Getting started
+
+- Admins: Gemini Notebook usage metrics are available by default in the Admin console under Generative AI > Gemini reports > Org-level usage and User-level usage. Visit the Help Center to learn more about reviewing Gemini usage in your organization and Gemini for Google Workspace log events.
+- End users: There is no end user setting for this feature.
+
+### Rollout pace
+
+- Rapid Release and Scheduled Release domains: Available now
+
+### Availability
+
+- Available to all Google Workspace customers that have access to Gemini reports in the Admin console
+
+### Resources
+
+- Google Workspace Admin Help: Review Gemini usage in your organization
+- Google Workspace Admin Help: Gemini for Google Workspace log events
+- Google Workspace Admin SDK Reports API: Gemini in Workspace Apps Activity Events
+- Google Workspace Updates Blog: Introducing comprehensive audit logs for Gemini Notebook in the Workspace Admin console
