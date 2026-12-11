@@ -84415,3 +84415,118 @@ For programmatic analysis, administrators can also query Gemini Notebook utiliza
 - Google Workspace Admin Help: Gemini for Google Workspace log events
 - Google Workspace Admin SDK Reports API: Gemini in Workspace Apps Activity Events
 - Google Workspace Updates Blog: Introducing comprehensive audit logs for Gemini Notebook in the Workspace Admin console
+
+# Document 557: Preview HTML files natively in Google Drive
+Source URL: https://workspaceupdates.googleblog.com/2026/12/preview-html-files-natively-in-google-drive.html
+Product area: drive
+
+We’re introducing the ability to preview HTML (.html) files directly in Google Drive. Instead of a wall of raw code, you can now view a fully rendered, interactive version of HTML files right in the Drive file previewer on the web.
+
+With the rise of AI tools like Gemini, users are increasingly creating self-contained HTML files, such as interactive dashboards, reports, and prototypes, that bundle data, presentation, and logic into a single file. Previously, opening an HTML file in Drive displayed only unrendered code, which meant you needed to download the file or rely on third-party tools to see the output.
+
+Now, when you open an HTML file in Drive, you can easily view, share, and comment on AI-generated artifacts, all while keeping it protected by Drive’s existing sharing and access controls.
+
+Some things to keep in mind:
+
+- HTML files are displayed in a secure, isolated preview.
+- All assets, such as stylesheets, scripts, and images, must be included within the single HTML file. Relative files and externally hosted resources will not load.
+
+### Getting started
+
+- Admins: There is no admin control for this feature.
+- End users: There is no end user setting for this feature. Simply open an HTML file in Drive to preview it. Visit the Help Center to learn more.
+
+### Rollout pace
+
+- Rapid Release and Scheduled Release domains: Gradual rollout (up to 15 days for feature visibility) starting on December 8, 2026
+
+### Availability
+
+- Available to all Google Workspace customers and users with personal Google accounts
+
+### Resources
+
+- Google Help: View & open files
+
+# Document 558: Edit HTML files from Google Drive in Google Sites
+Source URL: https://workspaceupdates.googleblog.com/2026/12/edit-html-files-from-google-drive-in-google-sites.html
+Product area: drive
+
+You can now open HTML files stored in Google Drive directly in Google Sites on the web. With one click, your file is added to a new, private site draft — fully interactive and ready to customize. From there, you can add more content, publish the site, and share it just like any other Google Site.
+
+This makes it easy to take the dashboards, prototypes, and trackers you build with AI tools and share them with your team, customers, or students, without converting the file or losing its formatting.
+
+### Getting started
+
+- Admins: There is no new admin control for this feature. Users can only open HTML files in Google Sites if Google Sites is turned on for them and they are allowed to create and edit sites. Sites created this way follow your organization's existing Google Sites and Google Drive policies.
+- End users: In Google Drive, open an HTML file and select Edit with Google Sites, or right-click the file and select Open with > Google Sites. It opens directly in Google Sites as a new draft, ready to edit and publish. Your original file in Drive isn't changed.
+
+### Rollout pace
+
+- Rapid Release and Scheduled Release domains: Gradual rollout (up to 15 days for feature visibility) starting on December 10, 2026
+
+### Availability
+
+- Available to all Google Workspace customers, Workspace Individual subscribers, and users with personal Google accounts.
+
+# Document 559: Shared drives in Google Drive now support up to 1 million items
+Source URL: https://workspaceupdates.googleblog.com/2026/12/shared-drives-in-google-drive-now-support-up-to-1-million-items.html
+Product area: drive
+
+We’re doubling the item limit for shared drives in Google Drive from 500,000 to 1 million items.
+
+This gives growing teams and organizations twice as much room to collaborate in a single shared drive. You can bring larger file migrations, department libraries, and long-term projects together in one place with consistent access controls.
+
+The 1 million-item limit includes files, folders, shortcuts, and items in the shared drive’s trash.
+
+### Getting started
+
+- Admins: There is no admin control for this feature. You can view item counts in the Admin console under Manage shared drives. Visit the Help Center to learn more about shared drive limits.
+- End users: There is no end user setting for this feature. Visit the Help Center to learn more about shared drive limits.
+
+### Rollout pace
+
+- Rapid Release and Scheduled Release domains: Full rollout (1–3 days for feature visibility) started on December 9, 2026
+
+### Availability
+
+- Business: Business Starter, Standard, and Plus
+- Enterprise: Enterprise Starter, Standard, and Plus
+- Education: Education Fundamentals, Standard, and Plus
+- Other Editions: Frontline Plus; Essentials, Enterprise Essentials, and Enterprise Essentials Plus; Nonprofits
+
+### Resources
+
+- Google Workspace Admin Help: Shared drive limits in Google Drive
+- Google Workspace Learning Center: What are shared drives?
+
+# Document 560: Get more out of the Gemini app with new plugins
+Source URL: https://workspaceupdates.googleblog.com/2026/12/get-more-out-of-gemini-app-with-new-plugins.html
+Product area: gemini-apps
+
+Plugins are rolling out in the Gemini app to help students, teachers, and other professionals set up useful skills and discover relevant apps for topics they care about. Plugins are bundles of Connected Apps and skills in categories like business or travel to help users get more done. Users can install plugins to access their skills and connect recommended apps for a more tailored chat experience, then call on them directly in a conversation using an @ mention.
+
+Three initial plugins are now available to users who are 18 years or older:
+
+- Productivity suite gets you through your day: a morning brief of meetings, tasks and missed emails, inbox triage, action items pulled from threads, focus time on your calendar, and a weekly digest.
+- Travel planning & booking takes a trip from idea to boarding: destination ideas, flight and hotel search, day-by-day itineraries, restaurant and activity bookings, price alerts, packing lists, visa and passport checks, and more.
+- Business is a toolkit tailored for small business owners: compare your prices and reviews against competitors, review last month's results, prepare for customer meetings, and make marketing posts.
+
+These plugins help students organize study schedules, teachers plan lessons or coordinate school trips, and professionals streamline project planning or manage work travel.
+
+### Getting started
+
+- Admins: There is no admin control for this feature. Visit the Help Center to learn more about turning the Gemini app on or off for users.
+- End users: Plugins must be enabled by the user. Visit the Help Center to learn more.
+
+### Rollout pace
+
+- Rapid Release and Scheduled Release domains: Available now
+
+### Availability
+
+- Available to all Google Workspace customers, Workspace Individual subscribers, and users with personal Google accounts who are 18 years or older
+
+### Resources
+
+- Gemini Help: Customize your Gemini chats experience
