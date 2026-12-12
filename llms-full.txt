@@ -84530,3 +84530,36 @@ These plugins help students organize study schedules, teachers plan lessons or c
 ### Resources
 
 - Gemini Help: Customize your Gemini chats experience
+
+# Document 561: More filter and search options for meeting rooms in Google Calendar
+Source URL: https://workspaceupdates.googleblog.com/2026/12/more-filter-and-search-options-for-meeting-rooms-in-Google-Calendar.html
+Product area: calendar
+
+When scheduling an in-person or hybrid meeting in a multi-floor office building, finding an available room on the right floor or with the right equipment shouldn’t require checking rooms one by one. To make it faster and easier to book the right space, we’re expanding room filtering and search in Google Calendar on the web to include building floors and admin-defined room features (such as whiteboards, accessibility equipment, or specialized AV setups).
+
+Previously, when browsing rooms in a building in Google Calendar on the web, you could only filter by room capacity, video conferencing, and audio (phone) equipment and free-text room search did not match custom room features categorized under “Other” in the Admin console. Whether you’re an executive assistant booking accessible rooms on a specific floor for leadership meetings, or a team member looking for a nearby room with a whiteboard, these updates help you narrow down the best options at a glance.
+
+Use the new “More room filters” () menu in Google Calendar on the web to filter rooms by building floor and admin-defined room features
+
+### Getting started
+
+- Admins: This feature will be ON by default for all organizations that have structured buildings and room resources configured in the Google Workspace Admin console; there is no separate admin toggle required to enable floor or feature filtering and search.
+- Recommended action for admins: To make custom room attributes appear by name in the More room filters () menu and in free-text room search, ensure they are defined as user-visible features with Category set to Other under Admin console > Directory > Buildings and resources > Manage resources > Features. Visit the Help Center to learn more about adding features to a calendar resource.
+- End users: There is no end user setting for this feature. Visit the Help Center to learn more about adding a room or resource to an event.
+
+### Rollout pace
+
+- Rapid and Scheduled Release domains: Extended rollout (potentially longer than 15 days for feature visibility) starting on Decemeber 11, 2026
+
+### Availability
+
+- Business: Business Starter, Standard, and Plus
+- Enterprise: Enterprise Starter, Standard, and Plus
+- Education: Education Fundamentals, Standard, and Plus
+- Other Editions: Frontline Starter, Standard, and Plus; Nonprofits
+
+### Resources
+
+- Google Workspace Admin Help: Add features to a calendar resource
+- Google Workspace Admin Help: Set up buildings, features & Calendar resources
+- Google Help: Add a room or resource to an event
