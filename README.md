@@ -13,8 +13,8 @@ This repository intentionally keeps the public structure minimal: no documentati
 
 `llms-full.txt` contains:
 
-- 561 official source documents
-- 561 preserved source URLs
+- 573 official source documents
+- 573 preserved source URLs
 - original document titles
 - product / coverage area metadata
 - extracted source content only
@@ -68,7 +68,7 @@ The corpus currently includes pages from these source bases:
 | `https://support.google.com/calendar` | 5 |
 | `https://support.google.com/photos` | 5 |
 | `https://blog.google` | 24 |
-| `https://workspaceupdates.googleblog.com` | 61 |
+| `https://workspaceupdates.googleblog.com` | 73 |
 | `https://support.google.com/android` | 3 |
 | `https://support.google.com/g` | 1 |
 | `https://support.google.com/keep` | 3 |
@@ -85,27 +85,27 @@ The corpus currently includes pages from these source bases:
 | Theme | Pages |
 |---|--:|
 | `workspace-site` | 168 |
-| `workspace-studio` | 31 |
-| `chat-developers` | 28 |
+| `workspace-studio` | 32 |
+| `chat-developers` | 29 |
 | `chat` | 23 |
-| `gemini-apps` | 27 |
-| `google-vids` | 21 |
+| `gemini-apps` | 28 |
+| `google-vids` | 22 |
 | `notebooklm` | 23 |
-| `admin-console` | 23 |
+| `admin-console` | 26 |
 | `workspace-learning-center` | 14 |
 | `chrome-ai` | 15 |
 | `apps-script-ai` | 12 |
 | `gmail` | 11 |
 | `youtube-ai` | 10 |
 | `appsheet` | 9 |
-| `sheets` | 13 |
+| `sheets` | 14 |
 | `drive` | 13 |
 | `search-ai` | 8 |
-| `docs-editors` | 10 |
-| `meet` | 18 |
+| `docs-editors` | 11 |
+| `meet` | 20 |
 | `workspace-developers` | 8 |
 | `slides` | 7 |
-| `calendar` | 10 |
+| `calendar` | 11 |
 | `forms` | 7 |
 | `looker-studio` | 5 |
 | `photos-ai` | 5 |
@@ -134,8 +134,8 @@ Regular maintenance should:
 - preserve the flat repository layout
 - update `llms-full.txt` and this README together
 
-Last corpus update: 2026-12-12.
-Last maintenance check: 2026-12-13.
+Last corpus update: 2026-12-18.
+Last maintenance check: 2026-12-18.
 
 ## Usage
 

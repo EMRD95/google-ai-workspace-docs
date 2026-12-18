@@ -84563,3 +84563,524 @@ Use the new “More room filters” () menu in Google Calendar on the web to fil
 - Google Workspace Admin Help: Add features to a calendar resource
 - Google Workspace Admin Help: Set up buildings, features & Calendar resources
 - Google Help: Add a room or resource to an event
+
+# Document 562: View, edit, and collaborate on Markdown (.md) files natively on Google Docs and Drive mobile apps
+Source URL: https://workspaceupdates.googleblog.com/2026/12/view-edit-and-collaborate-on-markdown-files-natively-on-Google-Docs-and-Drive-mobile-apps.html
+Product area: docs-editors
+
+Earlier this year, we bridged the gap between code and collaboration by introducing the ability to view, edit, and co-author Markdown (.md or .markdown) files natively inside Google Docs and preview them in Google Drive. We are now expanding these native Markdown capabilities to mobile devices, allowing you to preview, edit, and collaborate on Markdown files seamlessly across Android and iOS.
+
+Whether you are reviewing technical documentation, revising project specs, or managing AI-generated drafts on the go, you can now interact with Markdown files directly from your mobile device while keeping files in their native format.
+
+By bringing the collaborative power of Docs and Drive to mobile, both technical and non-technical teams can easily co-author documentation, review rendered layouts, and keep projects moving from anywhere without worrying about broken formatting or syntax.
+
+### Getting started
+
+- Admins: There is no admin control for this feature.
+- End users: There is no end-user setting for this feature. Visit the Help Center to learn more.
+
+### Rollout pace
+
+- Rapid Release and Scheduled Release domains: Available now
+
+### Availability
+
+- Available to all Google Workspace customers and users with personal Google accounts
+
+### Resources
+
+- Google Docs Editors Help: View and edit Markdown (.md) files in Google Docs - Android phone & tablet
+- Workspace Updates Blog: Preview, edit and collaborate on Markdown (.md) files natively across Drive and Docs
+- Workspace Blog: October Workspace Drops: Markdown, live voice and translations
+
+# Document 563: Filter data to a single value in one click in Google Sheets
+Source URL: https://workspaceupdates.googleblog.com/2026/12/filter-data-to-single-value-in-one-click-in-Google-Sheets.html
+Product area: sheets
+
+Google Sheets now lets you narrow a filter to a single value in one click with the new Only button. In the Filter by values menu, simply hover over any item and click the Only button to show just that value, saving you precious clicks. Note that this feature is only available in Sheets using a web browser.
+
+Whether you are checking sales region by region or reviewing tasks owner by owner, you can step from one view to the next without manually unchecking past selections each time, allowing you to explore your data faster.
+
+Hovering over an item in the “Filter by values” menu and clicking “Only” to isolate a single value in Google Sheets.
+
+### Getting started
+
+- Admins: There is no admin control for this feature.
+- End users: There is no end user setting for this feature; it is enabled by default in Google Sheets on the web. Visit the Help Center to learn more about sorting and filtering your data in Google Sheets.
+
+### Rollout pace
+
+- Rapid Release domains: Gradual rollout (up to 15 days for feature visibility) started on December 14, 2026
+- Scheduled Release domains: Gradual rollout (up to 15 days for feature visibility) starting on January 11, 2027
+
+### Availability
+
+- Available to all Google Workspace customers and users with personal Google accounts
+
+### Resources
+
+- Google Docs Editors Help: Sort & filter your data
+- Google Docs Editors Help: Filter your charts and tables with Slicers
+- Google Docs Editors Help: Create & use pivot tables
+
+# Document 564: Stream Google Workspace audit log events directly to Google Cloud Logging
+Source URL: https://workspaceupdates.googleblog.com/2026/12/stream-google-workspace-audit-log-events-directly-to-Google-Cloud-Logging.html
+Product area: admin-console
+
+To help security and IT teams centralize observability and streamline threat investigations, Google Workspace administrators can now stream Google Workspace audit log events in near real time directly to a Google Cloud project in Google Cloud Logging. By exporting logs from selected Google Workspace applications—such as Gmail, Google Drive, and Google Chat—to Cloud Logging, organizations gain flexible, scalable control over how they analyze, retain, and route Workspace activity data.
+
+Once enabled, streaming Workspace audit logs to Google Cloud Logging lets admins:
+
+- Unify security investigations: Query and correlate Google Workspace activity logs alongside Google Cloud audit logs in Logs Explorer.
+- Manage volume and costs: Filter or exclude log events before ingestion using Cloud Logging sinks.
+- Meet custom compliance needs: Configure custom retention periods, storage regions, and customer-managed encryption keys (CMEK) in Cloud Logging buckets.
+- Integrate with third-party SIEMs: Route log events in near real time to third-party SIEM platforms or other destinations using Cloud Logging sinks and Pub/Sub.
+
+Important considerations:
+
+- Only log events created after you turn ON the export are streamed to Cloud Logging; historical log events are not backfilled.
+- By default, Cloud Logging retains exported log events for 30 days (which can be customized in Cloud Logging buckets), and ingestion and storage costs are billed to the destination Google Cloud project.
+- This project-level export streams logs for selected Google Workspace applications to a specific Google Cloud project, and is distinct from organization-level sharing of admin, user, OAuth, SAML, and Access Transparency logs via Share data with Google Cloud services.
+
+### Getting started
+
+- Admins: This feature will be OFF by default and can be enabled at the domain level by a super administrator via Admin console > Reporting > Data integrations > Cloud Logging export (requires a Google Cloud project in your organization with billing turned on). Visit the Help Center to learn more about exporting log events to Google Cloud Logging.
+- End users: There is no end user setting for this feature.
+
+### Rollout pace
+
+- Rapid Release and Scheduled Release domains: Available now
+
+### Availability
+
+- Enterprise: Enterprise Standard and Plus
+- Education: Education Standard and Plus
+- Other Editions: Frontline Plus; Enterprise Essentials Plus
+
+### Resources
+
+- Google Workspace Admin Help: Export log events to Google Cloud Logging
+- Google Workspace Admin Help: Share data with Google Cloud services
+- Google Cloud: Cloud Logging pricing
+
+# Document 565: Turn Google Docs and PDFs into higher-quality, customizable videos with Google Vids
+Source URL: https://workspaceupdates.googleblog.com/2026/12/turn-google-docs-and-pdfs-into-higher-quality-customizable-videos-with-Google-Vids.html
+Product area: google-vids
+
+We're upgrading how you turn a Google Doc or PDF into a video with Google Vids. You now have more control over the type of video you create, its duration, and how it looks. Vids also pulls images from your document straight into the video, so the result looks more like your source content.
+
+Key capabilities include:
+
+- Choose the type of video: Create a summary, a pitch or a step-by-step guide. You can also use your document text as the video script.
+- Pick a length: Choose 30 seconds, 1 minute, or 2–3 minutes.
+- Set the visual style: Choose from updated styles such as 3D illustration, graphic pop and mid-century minimalism, or upload your own reference image.
+- Bring your images along: Vids automatically adds relevant images from your Doc or PDF to the video.
+
+Docs-to-Vids can help:
+
+- Teams sharing updates: Turn a project update, launch plan, or recap into a short video for your team to watch.
+- Trainers and educators: Turn a how-to or lesson into a step-by-step video.
+- Sales and marketing teams: Turn a one-pager into a pitch video in minutes.
+
+### Getting started
+
+- Admins: There is no admin control for this feature.
+- End users: This feature will be available both via Google Vids and via Google Docs. There is no end user setting for this feature. Visit the Help Center to learn more.
+
+### Rollout pace
+
+- Rapid Release and Scheduled Release domains: Gradual rollout (up to 15 days for feature visibility) started on December 10, 2026
+
+### Availability
+
+- Business: Business Starter, Standard, and Plus
+- Enterprise: Enterprise Starter, Standard, and Plus
+- Education: Education Plus
+- Consumer: Google AI Plus, Pro, and Ultra
+- Other Editions: Nonprofits
+- Education Add-ons: Google AI Pro for Education; Teaching and Learning
+
+### Resources
+
+- Google Help: Get started with Google Vids
+
+# Document 566: Bringing the Gemini agent and new admin controls to Google Workspace Business plans
+Source URL: https://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html
+Product area: gemini-apps
+
+We’re now including Gemini for business, Google’s AI assistant and agent for multi-step work with business privacy and admin controls, in eligible Google Workspace Business plans. Gemini for business gives access to the Gemini agent across a new web and mobile experience and in Workspace apps, allowing teams to turn Gmail threads and Drive files into reports, run Deep Research, and build reusable skills. You can learn more about the Gemini agent and how it integrates into the apps you use every day in our blog post.
+
+What is included in Google Workspace Business plans:
+
+- Business Standard and Business Plus: Gemini for business on web and mobile with higher built-in usage limits. The same Gemini agent works inside Gmail, Docs, Drive, Calendar, Chat 1:1 direct messages, and Workspace Studio. It carries shared context across apps, runs multi-step and scheduled tasks, and uses admin-approved connectors under one policy set.
+- Business Starter: Gemini for business on web and mobile.
+
+### Admins stay in control
+
+- Keep existing work intact: Opted-in accounts retain access to the existing Gemini app, preserving past chats and Gems.
+- Predictable billing and usage: Per-user Gemini usage limits are included to get started and scale based on your Workspace edition, with options to expand capacity through a higher Business edition, a Gemini for business Team plan, or prepaid pay-as-you-go credits. Third-party models and prepaid pay-as-you-go credits stay OFF by default for all organizations, and eligible billing accounts require explicit admin enablement.
+- Privacy and terms: Your Workspace content is not reviewed by humans or used to train Google generative AI models without your permission. Gemini for business is offered as an additional Google service under the Google Cloud Platform Terms of Service. Google Vault, Data Regions, and self-serve Google Takeout do not apply at launch, though Google Workspace Support handles manual exports. Super administrators should review terms before opting in.
+
+### Getting started
+
+- Admins: Sign in as a super administrator at admin.google.com and go to AI and agents > Settings > Gemini for business. Seeing the opt-in option means your domain is ready; Manage service means access is active. If neither appears, the rollout has not reached your domain yet, or your domain is not eligible.
+- New direct self-serve Business customers: Access turns ON by default as the rollout reaches your domain.
+- Existing direct self-serve Business customers: Access stays OFF by default until you complete the one-time admin opt-in. Opting in enables org-wide access with no separate licenses; adjust by organizational unit or group afterward.
+- Admin console for Gemini: Manage connectors, usage, spending limits, and admin approval policies at gemini.admin.google.com (Note: You must first opt in using the steps above to access this page). Visit the Help Center to learn more about setting up Gemini for business, usage limits, pay-as-you-go billing eligibility, and terms and compliance.
+- End users: Once your admin has enabled Gemini for business for your organization, open the Gemini agent from the Google apps menu. You will see the option to start using Gemini for business. Opted-in accounts keep access to the existing Gemini app for past chats and Gems. The Gemini agent is built directly into your Workspace apps so it can take action across them, like drafting replies, scheduling meetings, and organizing files. If you need help, contact your administrator or visit the Help Center to learn more about getting started with Gemini for business.
+
+### Rollout and eligibility
+
+This update follows a phased rollout. For eligible Google Workspace Business edition customers, the rollout follows an extended rollout schedule—potentially longer than 15 days for feature visibility:
+
+- New Google Workspace customers with a Business Starter, Standard, or Plus plan: Gradual rollout began December 11, 2026, and expands through January 2027.
+- Existing Google Workspace customers with a Business Starter, Standard, or Plus plan: Rollout via admin opt-in begins December 16, 2026, and expands through January 2027.
+
+Visit the Help Center to learn more about eligible editions and exclusions.
+
+### Resources
+
+- Google Workspace Admin Help: About Gemini for business
+- Google Workspace Admin Help: About the Gemini Admin console
+- Google Workspace Admin Help: Turn Gemini for business on or off for users
+- Google Help: Get started with Gemini for business
+- Google Workspace Blog: Welcome to the agentic workspace: introducing the Gemini agent and minis in Google Workspace
+
+# Document 567: AI agents in Google Chat now support message streaming and sessions for an improved experience
+Source URL: https://workspaceupdates.googleblog.com/2026/12/ai-agents-in-google-chat-now-support-message-streaming-and-sessions-for-an-improved-experience.html
+Product area: chat-developers
+
+With enhancements to the Google Chat API, developers can now build AI agents in Google Chat using real-time message streaming and conversation sessions to provide responsive, multi-turn agent experiences across web, Android, and iOS.
+
+Organize conversations into sessions
+
+Turning on Agentic features in the Google Cloud console adds an Agent label to your Chat app and moves your app to the Agents Section. It will also organize 1:1 direct messages into separate sessions.
+
+- Multi-turn task threads: You can start a fresh session for a new topic and revisit past threads from the Recent list
+- Session management APIs: Agents can start sessions, list threads, and update session titles and icons through the Google Chat API.
+
+Opt into Agentic features in the Google Cloud console
+
+Organize conversation into sessions
+
+Stream real-time progress and responses
+
+With message streaming, you can follow an agent's progress in 1:1 direct messages, group DMs, and spaces:
+
+- Live progress and steps: Show a real-time status label (such as "Thinking…" or "Searching documentation…") with a list of intermediate steps.
+- Incremental text responses: You can view textual responses as they are generated instead of waiting for the entire response to be generated
+- User-initiated cancellation: Let the user select Stop at any time so the agent can save the partial reply or discard it.
+
+### Getting started
+
+- Admins: There is no admin control for these features.
+- End users: There is no end-user setting for these features. Message streaming and sessions appear in Google Chat apps whose developers have enabled them. Users on older Android or iOS app versions should update Google Chat to view live streaming responses.
+- Developers: Turn on Agentic features on the Google Chat API Configuration page in the Google Cloud console to enable sessions, and use the Google Chat API to stream messages and manage session threads. Visit the Google Chat API documentation to learn more about streaming messages and organizing conversations into sessions.
+
+### Rollout pace
+
+- Rapid Release and Scheduled Release domains: Available now
+
+### Availability
+
+- Available to all Google Workspace customers, Workspace Individual subscribers, and users with personal Google accounts
+
+### Resources
+
+- Google Chat API Developers: Stream messages using the Google Chat API
+- Google Chat API Developers: Organize conversations into sessions
+
+# Document 568: Simplify and manage Google Antigravity usage for Google Workspace accounts and explore Google AI in the new AI discovery hub
+Source URL: https://workspaceupdates.googleblog.com/2026/12/simplify-and-manage-google-antigravity-usage-for-Google-Workspace-accounts-and-explore-Google-AI-in-the-new-AI-discovery-hub.html
+Product area: admin-console
+
+Eligible Google Workspace customers can now enable their teams to use Google Antigravity with their existing Workspace accounts with no separate Google Cloud project required. Antigravity, Google's agentic development platform, is built to help your technical teams code with AI agents. With this update, developers get a direct path to build with AI agents on their work accounts without switching to personal accounts or asking administrators to set up cloud infrastructure.
+
+And to make it easier for everyone in your organization to find and launch Antigravity alongside other Google AI tools, we are also introducing the AI discovery hub. The AI discovery hub brings together the Google AI apps, Workspace AI features, and AI models available to users in your organization in one place.
+
+Sign in with your Workspace account and get started in minutes
+
+Eligible organizations (direct, online-billed Google Workspace Business and Enterprise customers — see pay-as-you-go eligibility and the Availability section below) can enable Antigravity directly for their existing Workspace accounts:
+
+- Use existing Workspace credentials: Developers can sign in with their Workspace accounts using the Antigravity desktop app (version 2.41.1 or higher), the Antigravity CLI (version 1.5.31 or higher), or supported IDE extensions.
+- Simple setup and centralized admin controls: Admins can enable paid Gemini for business plans (details below) without creating a separate Google Cloud project or configuring Cloud IAM permissions. Workspace subscriptions, Gemini for business plans, subscription payment methods, and turning Antigravity access on or off remain in the Google Admin console, while pay-as-you-go prepaid credits, usage, and organization-wide Antigravity developer controls are managed in Gemini’s new admin console.
+- Data protections and updated terms: Antigravity is available to eligible Workspace customers as an additional Google service under updated terms and the Google Privacy Policy. Your Workspace content is not used to train foundational Gemini models without explicit permission. We are working to bring full Google Cloud terms and additional enterprise compliance controls soon.
+
+Flexible, opt-in plans and predictable billing
+
+Organizations can choose the access model that fits their team needs:
+
+- Flexible usage plans: Admins can choose Gemini for business via a Team plan (Standard or Premium) for up to 200 seats, enable opt-in pay-as-you-go prepaid credits billed to your organization's existing payment method on file, or combine a Team plan with prepaid credits for extra capacity and third-party model usage. Third-party models are off by default and billed via pay-as-you-go prepaid credits only across all plans (not available on Business Starter or Enterprise Starter).
+- Predictable spend controls for pay-as-you-go prepaid credits: For pay-as-you-go prepaid credits, paid usage stops automatically when your shared organization-wide balance reaches $0 and prompts developers to ask their admin to add credits. An admin can turn on optional auto-reload with a monthly limit.
+- User upgrade requests: For eligible customers, if a Team plan or pay-as-you-go is not yet enabled for your organization or developers need more usage, developers can initiate an upgrade request from Antigravity to notify their super administrator. Requests arrive via email with a direct setup link, making it easier for admins to gauge Antigravity demand and purchase a Team plan in the Google Admin console or add prepaid credits in Gemini’s admin console.
+
+Administrators can manage Antigravity developer controls, pay-as-you-go prepaid credits, and usage from Gemini’s admin console
+
+AI discovery hub: one place for Google AI
+
+Alongside Antigravity, the AI discovery hub gives users and super administrators one place to find, understand, and open the Google AI tools included with their Workspace account.
+
+Explore and launch AI tools for your work account
+
+With the AI discovery hub, users can see what is ready for their work account from a single page:
+
+- Launch enabled AI apps: Open the AI apps turned on for their account directly from the hub. Depending on an organization's plan and settings, this can include Antigravity, Gemini, Gemini for business, and Gemini Notebook.
+- Discover Workspace AI features: Browse AI features available across Workspace apps, such as "Help me write" in Google Docs, Live speech translation in Google Meet, and Audio Overviews in Google Drive, with quick usage tips and direct links to open each app.
+- View available AI models: See a featured Google AI model and expand the list to view other Google and third-party models enabled by their organization. Users can also see which apps let them choose a specific model, while Workspace apps select AI models automatically.
+- Understand tool availability: Quickly see when an AI tool is ready to use. For example, users will see if Workspace smart features are turned off in their personal settings (with a prompt to turn them on).
+
+Get an organization-wide view in the Google Admin console
+
+For super administrators in eligible direct Workspace organizations, the AI discovery hub also provides an organization view inside the Google Admin console:
+
+- See active AI tools across your organization: View which AI apps, Workspace AI features, and AI models are active across your organization in one place.
+- Switch between Admin view and Personal view: Move seamlessly between your organization's Admin view in the Google Admin console and your own Personal view.
+- Jump directly to management settings: Navigate directly to the relevant settings in the Google Admin console or Gemini’s admin console to manage access, enable services, or add prepaid credits. The AI discovery hub reflects your existing organization settings and does not change your current admin controls, user entitlements, or billing.
+
+### Getting started
+
+- Admins:
+- Google Antigravity: Antigravity access (as an additional Google service) is ON by default for eligible Workspace organizations and can be turned on or off by an organizational unit or group in the Google Admin console for both free and paid access. Paid billing is OFF by default—no charges occur unless an admin purchases a Team plan or adds prepaid credits. To get started with a Team plan (Standard or Premium), existing Workspace customers can purchase and assign seats in the Google Admin console. To enable pay-as-you-go prepaid credits or manage organization-wide Antigravity developer controls, open Gemini’s admin console directly or from the Google Admin console. Prepaid credits are pooled across your organization, and Antigravity developer controls in Gemini’s admin console apply organization-wide. User upgrade requests are ON by default and can be turned on or off by an organizational unit or group in the Google Admin console. Learn more about setting up Google Antigravity and managing prepaid credits.
+- AI discovery hub: No action is required to enable the AI discovery hub. Super administrators in eligible direct Workspace organizations can open it in the Google Admin console, or via the Personal view. Existing Workspace AI app, feature, and model settings continue to be managed in the Google Admin console (with Antigravity developer controls and pay-as-you-go prepaid credits managed in Gemini’s admin console).
+- Developers and end users:
+- Google Antigravity: Download or update the Antigravity desktop app (version 2.41.1 or higher), CLI (version 1.5.31 or higher), or a supported IDE extension and sign in with your Workspace account (accepting the Antigravity Terms of Service in-app), or launch Antigravity from the AI discovery hub. In eligible organizations, if paid access is not yet enabled, you can request an upgrade directly in Antigravity to notify your Workspace super administrator. Visit the Google Antigravity documentation.
+- AI discovery hub: Sign in with your Workspace account and visit the AI discovery hub to see the AI apps, Workspace features, and models available to you. Visit the Help Center to learn more about exploring Google AI tools in AI discovery hub.
+
+### Rollout pace
+
+Rapid Release and Scheduled Release domains: Full rollout (1-3 days for feature visibility) starting on December 15, 2026
+
+### Availability
+
+Available to eligible Google Workspace customers on:
+
+- Business: Business Starter, Standard, and Plus
+- Enterprise: Enterprise Starter, Standard, and Plus
+
+Feature eligibility details:
+
+- Google Antigravity: Available to direct customers on automatic online billing (pay-as-you-go prepaid credits exclude reseller-billed, monthly-invoiced, and Workspace free-trial accounts). Team plans support up to 200 seats; organizations that need more than 200 seats can contact sales to find the right solution for their needs, including pay-as-you-go and enterprise options. See pay-as-you-go eligibility and Team plans for details.
+- AI discovery hub: Direct paid customers with a verified domain get both the Personal view and the super administrator Admin view. Resold customers and paid Google Workspace accounts on @gmail.com get a read-only end-user view (without the Admin view or Google Antigravity at launch).
+
+Not currently available for (Antigravity for Workspace and AI discovery hub): Google Workspace for Education, Frontline, Essentials, and Nonprofits.
+
+Additionally, the following are not currently available for the AI discovery hub: unverified domains, standalone Team plans, cloud-managed Gemini Enterprise accounts without an eligible Workspace plan, Cloud Identity-only accounts, and personal Google Accounts (personal Google Accounts and standalone Team plans remain supported for Antigravity separately outside this Workspace integration).
+
+### Resources
+
+- Google Workspace Admin Help: Set up Google Antigravity
+- Google Workspace Admin Help: Pay-as-you-go eligibility
+- Google Workspace Admin Help: About the admin console
+- Google Cloud documentation: Manage prepaid credits and auto-reload
+- Antigravity Documentation: Get started with Antigravity
+- Google Antigravity
+- AI discovery hub
+- Google Workspace Help: Explore Google AI tools in AI discovery hub
+- AI discovery hub in the Google Admin console
+- Gemini’s admin console
+
+# Document 569: Make and receive 1:1 calls across Google Meet in Gmail
+Source URL: https://workspaceupdates.googleblog.com/2026/12/make-and-receive-1-1-calls-across-google-meet-in-gmail.html
+Product area: meet
+
+Users can now make and answer 1:1 calls in the Google Meet tab inside the Gmail iOS mobile app. This capability is coming to Android devices and to Web soon.
+
+Note: This launch only applies to Workspace users, it is not impacting personal Google accounts.
+
+With this update, Google Workspace users can:
+
+- Start and manage 1:1 calls from the Meet tab in the Gmail iOS app. Previously, Gmail's Meet tab on iOS only showed scheduled Google Calendar meetings. It now includes contact search, a New call button, and 1:1 call history. Users can also verify and manage their phone number so contacts can reach them by phone number or email. Soon, the changes will come to Android devices and Web too.
+- Recommendation: To ensure reachability, users should start a Google Chat conversation or add each other as contacts.
+
+### Getting started
+
+- Admins: This feature is only impacting end users. However, admins still can manage their existing Google Meet calling controls in the Admin console. Controls can be configured at the domain, organizational unit (OU), or group level. Previously configured admin controls will not be changed as part of this release. Visit the Help Center to learn more about managing Google Meet calling for your organization.
+- End users: Incoming ringing in Gmail is ON by default when the Meet or Chat tab is enabled, unless previously turned off. If only the Chat tab is enabled, Gmail rings only for people with an existing 1:1 Google Chat conversation with the caller. If both the Meet and Chat tabs are turned off, incoming ringing in Gmail is OFF. Users can turn incoming ringing on or off at the user level in Gmail. Visit the Help Center to learn more about making and receiving Google Meet calls in Gmail. Users making a cross domain call to another user whose domain only allows for calls from only contacts and in-domain users should ensure the other user has them saved as a contact or they have established a mutual Google Chat conversation with the other user.
+
+“Rings for incoming calls” setting on iOS phones for end users
+
+### Rollout pace
+
+- Rapid Release domains: Extended rollout (potentially longer than 15 days for feature visibility) starting on December 14, 2026
+- Scheduled Release domains: Extended rollout (potentially longer than 15 days for feature visibility) starting on December 14, 2026
+- For Android Gmail, the feature will start rolling out in early 2027
+
+### Availability
+
+- Available to Google Workspace customers with access to Gmail and Google Meet.
+
+Note: This launch is not impacting personal Google accounts.
+
+### Resources
+
+- Google Workspace Admin Help: Configuration of Calling in Organization
+- Google Help: Make a 1:1 direct call on the Meet tab in the Gmail app
+
+# Document 570: Expanded nested filtering across Google Workspace log events in the Admin console
+Source URL: https://workspaceupdates.googleblog.com/2026/12/expanded-nested-filtering-across-google-Workspace-log-events-in-the-Admin-console.html
+Product area: admin-console
+
+Earlier this year, we introduced expanded event fields in Workspace audit logs and nested log filtering for Gmail and Google Drive. We are now expanding nested filtering across all applicable log event data sources in the security investigation tool and the audit and investigation tool, using both the linear filter and the condition builder.
+
+Administrators can now filter investigations across supported data sources using four nested attribute groups:
+
+- Network info (new filter): Filter by IP ASN, Region code, and Subdivision code across applicable log event data sources (such as Admin, Drive, Gmail, Chat, Chrome, Calendar, Meet, Groups, SAML, OAuth, Gemini App, Gemini for Workspace, Gemini Notebook, and Workspace Studio).
+- Resources: Filter by Resource ID, Resource title, Resource type, and Owner details (Owner type and Owner identity) across additional log event data sources where the Resources column is available, including Admin, Assignments, Calendar, Chat, Chrome, Data Migration, Directory Sync, Gemini App, Gemini Notebook, Groups, Groups Enterprise, Keep, Looker Studio, Meet, Meet Hardware, Vault, Voice, and Workspace Studio. Note that classification label filters remain available for Drive and Gmail log events only, and Resource relation remains view-only.
+- Actor application info: Filter by Actor application name, Actor OAuth client ID, and Impersonation across additional data sources, including Admin, Admin data action, Assignments, Calendar, Chat, Chrome, Chrome Sync, Classroom, Context-Aware Access, Data Migration, Directory Sync, Gemini App, Gemini Notebook, Groups, Groups Enterprise, Keep, Looker Studio, Meet, Multi-party approvals, and Voice.
+- User device info: Filter by User device ID, User device OS version, and User device type across additional data sources, including Chrome, Classroom, Contacts, Directory Sync, Drive, Gemini App, Gemini for Workspace, Groups, Keep, Looker Studio, Meet, Meet Hardware, Rule, and SAML.
+
+These expanded filters help administrators trace suspicious activity across Workspace services by isolating events linked to specific network regions, OAuth applications, resources, or managed and unmanaged devices.
+
+### Getting started
+
+- Admins: There is no admin control for this feature. Once rolled out, the nested filters appear automatically in the filter menu and condition builder for applicable log event data sources in the Admin console under Security > Security center > Investigation tool (or Reporting > Audit and investigation). Visit the Help Center to learn more about using the security investigation tool.
+- End users: There is no end user setting or impact for this feature.
+
+### Rollout pace
+
+- Rapid Release and Scheduled Release domains: Full rollout (1-3 days for feature visibility) starting on December 15, 2026
+
+### Availability
+
+- Available for Google Workspace editions with Audit Log eligible editions. Note that the security investigation tool and classification labels are available only for select editions.
+
+### Resources
+
+- Google Workspace Admin Help: About the security investigation tool
+- Google Workspace Admin Help: Admin log events
+- Google Workspace Updates: Workspace audit logs: New functionality and expanded event fields (March 2026)
+- Google Workspace Updates: Workspace audit logs: New functionality and expanded event fields in the Admin console (April 2026)
+
+# Document 571: More control over Workspace Studio flows with per-step approvals, custom Gmail label triggers, and webhook headers
+Source URL: https://workspaceupdates.googleblog.com/2026/12/more-control-over-workspace-studio-flows-with-per-step-approvals-custom-Gmail-label-triggers-and-webhook-headers.html
+Product area: workspace-studio
+
+We’re introducing several updates in Google Workspace Studio to give flow creators finer control over how automations are triggered, reviewed, and connected to external services:
+
+Per-step approval controls (“My approval required”): You can now require your manual approval before any individual action step runs by turning on the “My approval required” toggle in that step’s configuration panel (off by default). Steps with approval enabled display an “Approval required” badge on the flow canvas, pause execution until you respond, and override auto-approve defaults. Review requests appear on the Workspace Studio Approvals page (and via Google Chat notifications, if enabled).
+
+Turning on “My approval required” adds an “Approval required” badge to the step and pauses execution for your review each time it runs.
+
+Trigger flows using custom Gmail labels: In the “When I get an email” starter (under “Specific emails”), the Gmail label dropdown now includes your custom, user-created Gmail labels sorted alphabetically below built-in labels (such as Important, Personal, and Promotional).
+
+Custom Gmail labels now appear alphabetically below built-in labels in the “When I get an email” starter.
+
+Custom HTTP headers in the “Send a webhook” step: When configuring a “Send a webhook” step, expand “Show more” to add custom HTTP request headers as key-value pairs—for example, authentication details (such as Authorization or X-API-Key), Content-Type, or custom routing metadata. Header values are encrypted at rest and excluded from execution activity and error logs. When a webhook step requires approval, the approval card shows the URL and effective headers so you can verify exactly what will be sent before approving.
+
+Expand “Show more” in the “Send a webhook” step to configure up to 50 static HTTP header key-value pairs.
+
+Easier browsing on the Approvals page: The Workspace Studio Approvals page now supports infinite scrolling so you can view all of your pending approvals without pagination limits.
+
+As teams automate more day-to-day workflows across Workspace and third-party tools, they need both flexibility and confidence that critical actions won’t run unchecked. These updates help you:
+
+- Add human oversight right where it matters: Keep routine steps fully automated while pausing high-stakes actions—like sending external emails, updating key records, or calling external endpoints—for your explicit review.
+- Build on the inbox organization you already use: Pair Workspace Studio directly with your existing Gmail filters and custom label taxonomies instead of recreating filtering logic in every flow.
+- Connect securely to more external APIs: Integrate with internal endpoints and third-party services that require authentication headers or custom metadata while keeping sensitive header values encrypted at rest and out of activity logs.
+
+Additional details
+
+- Gmail custom label timing: Because custom labels are part of the “When I get an email” starter, flows only trigger when a Gmail filter applies a label automatically as a new email arrives. Manually adding a label to an existing email later will not trigger the flow.
+- Webhook header limits & behavior: You can add up to 50 static plaintext header rows per “Send a webhook” step. Dynamic variable chips are not supported in header fields in this release. Completely blank rows are removed automatically on save, and if duplicate header keys are entered, the last row’s value is sent.
+
+### Getting started
+
+- Admins:
+- Per-step approvals (“My approval required”), custom Gmail label triggers, and infinite scrolling on the Approvals page have no new admin controls and inherit your existing Workspace Studio domain and organizational unit policies.
+- Custom headers in the “Send a webhook” step follow your existing webhook Admin console settings and URL allowlists, which remain OFF by default unless enabled under Apps > Google Workspace > Workspace Studio. Visit the Help Center to learn more about managing access to steps and starters in Workspace Studio.
+- End users:
+- These updates will be available directly in Google Workspace Studio once rolled out. The “My approval required” toggle is OFF by default for each step and can be enabled individually in the flow builder.
+- Visit the Help Center to learn more about supported starters and steps in Workspace Studio and sending webhooks.
+
+### Rollout pace
+
+- Rapid Release and Scheduled Release domains: Available now
+
+### Availability
+
+- Business: Business Starter, Standard, and Plus
+- Enterprise: Enterprise Standard and Plus
+- Education: Education Fundamentals, Standard, and Plus
+- Education Add-ons: Google AI Pro for Education; Teaching and Learning
+- Other Add-ons: Google AI Ultra for Business; AI Expanded Access
+
+### Resources
+
+- Google Workspace Admin Help: Workspace Studio
+- Google Workspace Admin Help: Manage access to steps and starters in Workspace Studio
+- Workspace Studio Help: Get Started with Workspace Studio
+- Workspace Studio Help: Supported starters and steps in Workspace Studio
+- Workspace Studio Help: Send a webhook in Workspace Studio
+- YouTube: Workspace Studio Playlist
+- Discord: Workspace Studio Channel
+
+# Document 572: Find your next meeting faster, customize your theme with dark mode, and connect with guests from the Google Meet homepage
+Source URL: https://workspaceupdates.googleblog.com/2026/12/find-your-next-meeting-faster-customize-your-theme-with-dark-mode-and-connect-with-guests-from-the-Google-Meet-homepage.html
+Product area: meet
+
+Earlier this year, we introduced a new Google Meet homepage to help you prepare for your day and access meeting attachments. Now, we’re making three updates for Google Meet on the web that make your homepage easier to scan, personalize, and act on:
+
+- Dark mode and appearance preferences: You can now customize the appearance of Google Meet on the web—including the homepage, pre-meeting green room, and post-call screens—to match your preference or browser theme. In the Appearance section of Google Meet settings, you can choose from three options:
+- Browser default: Automatically matches your browser's appearance setting.
+- Dark: Keeps supported Google Meet web pages in dark mode regardless of your browser setting.
+- Light: Keeps supported Google Meet web pages in light mode regardless of your browser setting. (Active video calls continue to use a dark interface across all appearance settings to keep the focus on meeting participants and shared content.)
+- See what's next, first: Ongoing and upcoming meetings appear at the top of your agenda with past meetings moved below your upcoming meetings
+- Email or chat with meeting guests: Running late, sharing an agenda, or sending a quick follow-up? On any scheduled meeting card on your homepage agenda, open More options (the three-dot menu) and select Email or Chat with guests.
+
+### Getting started
+
+- Admins: There is no admin control for these features. Chat with guests is available only when Google Chat is turned on for your users. If Google Chat is turned off, the option is disabled.
+- End users:
+- The updated homepage layout and guest communication options are on by default on meet.google.com on the web on a computer. From a meeting on your agenda, open More options to select Email guests or Chat with guests.
+- Appearance settings default to Browser default. To change your theme, open Settings on meet.google.com, select Appearance, and choose Browser default, Light, or Dark.
+- Use our Help Center to learn more about using the Meet homepage.
+
+### Rollout pace
+
+- Rapid Release domains: Gradual rollout (up to 15 days for feature visibility) starting on December 14, 2026
+- Scheduled Release domains: Gradual rollout (up to 15 days for feature visibility) starting on January 4, 2027
+
+### Availability
+
+- Updated homepage layout, dark mode, and email guests: Available to all Google Workspace customers, Workspace Individual subscribers, and users with personal Google accounts
+- Chat with guests: Available to all Google Workspace customers with Google Chat enabled
+
+### Resources
+
+- Google Meet Help Center: Use the Google Meet Homepage
+- Google Help: Invite people to your Calendar event
+- Google Help: Chat with guests from a Google Calendar event
+- Google Workspace Updates Blog: Join calls faster and get ready for the day ahead with the new Google Meet homepage
+
+# Document 573: Easily view your Google Calendar in another time zone
+Source URL: https://workspaceupdates.googleblog.com/2026/12/easily-view-your-google-calendar-in-another-time-zone.html
+Product area: calendar
+
+We’re introducing a quick way to temporarily view your Google Calendar on the web in another time zone — without changing your primary time zone settings or reloading the page.
+
+Previously, viewing your schedule in a different time zone required updating your primary time zone in Settings, which affected your notifications and how your availability appears to others. Now, you can view your calendar in another time zone directly from the calendar grid to temporarily shift how events appear while keeping your primary time zone intact.
+
+This is helpful if you:
+
+- Support leaders or teammates across time zones: Quickly switch the grid to a principal’s or colleague’s time zone to check their day or week, then switch back in one click.
+- Plan upcoming travel: Preview how your schedule will look in a destination time zone to spot early mornings, late evenings, or lunch conflicts before you travel.
+- Coordinate global meetings: Temporarily view your calendar in an attendee’s time zone while checking availability and creating new events.
+
+How it works:
+
+- Switch in one click or search for any time zone: Hover over or focus your primary time zone column on the left side of your calendar and click the + (View in another time zone) button to search for any time zone, or click directly on a configured secondary or tertiary time zone column label to switch immediately.
+- Save frequently used time zones automatically: If you select a new time zone and have an open secondary or tertiary time zone slot, Calendar automatically saves it to that slot for future reference. You can also remove secondary or tertiary time zones directly from the grid header.
+- Clear visual indicator and easy reset: Your active display time zone is highlighted next to the grid with a close (×) button (Reset time zone) to return to your primary time zone—or you can click your primary time zone label. In views without time zone columns (such as Month, Schedule, Year, or Search), a banner shows the active display time zone with a Back to [primary time zone] button.
+- Resets automatically: Your temporary display time zone stays active as you navigate within Calendar and resets automatically when you close or reload the tab.
+
+### Getting started
+
+- Admins: There is no admin control for this feature.
+- End users: Users can temporarily switch their display time zone directly from the time zone column header on Google Calendar on the web.
+
+### Rollout pace
+
+- Rapid and Scheduled Release domains: Extended rollout (potentially longer than 15 days for feature visibility) starting on December 11, 2026
+
+### Availability
+
+- Available to all Google Workspace customers, Workspace Individual subscribers, and users with personal Google accounts
