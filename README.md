@@ -13,8 +13,8 @@ This repository intentionally keeps the public structure minimal: no documentati
 
 `llms-full.txt` contains:
 
-- 573 official source documents
-- 573 preserved source URLs
+- 579 official source documents
+- 579 preserved source URLs
 - original document titles
 - product / coverage area metadata
 - extracted source content only
@@ -68,7 +68,7 @@ The corpus currently includes pages from these source bases:
 | `https://support.google.com/calendar` | 5 |
 | `https://support.google.com/photos` | 5 |
 | `https://blog.google` | 24 |
-| `https://workspaceupdates.googleblog.com` | 73 |
+| `https://workspaceupdates.googleblog.com` | 79 |
 | `https://support.google.com/android` | 3 |
 | `https://support.google.com/g` | 1 |
 | `https://support.google.com/keep` | 3 |
@@ -87,10 +87,10 @@ The corpus currently includes pages from these source bases:
 | `workspace-site` | 168 |
 | `workspace-studio` | 32 |
 | `chat-developers` | 29 |
-| `chat` | 23 |
+| `chat` | 24 |
 | `gemini-apps` | 28 |
-| `google-vids` | 22 |
-| `notebooklm` | 23 |
+| `google-vids` | 23 |
+| `notebooklm` | 24 |
 | `admin-console` | 26 |
 | `workspace-learning-center` | 14 |
 | `chrome-ai` | 15 |
@@ -98,12 +98,12 @@ The corpus currently includes pages from these source bases:
 | `gmail` | 11 |
 | `youtube-ai` | 10 |
 | `appsheet` | 9 |
-| `sheets` | 14 |
+| `sheets` | 15 |
 | `drive` | 13 |
 | `search-ai` | 8 |
 | `docs-editors` | 11 |
 | `meet` | 20 |
-| `workspace-developers` | 8 |
+| `workspace-developers` | 9 |
 | `slides` | 7 |
 | `calendar` | 11 |
 | `forms` | 7 |
@@ -118,7 +118,7 @@ The corpus currently includes pages from these source bases:
 | `ai-studio` | 1 |
 | `google-classroom` | 2 |
 | `gemini-enterprise` | 3 |
-| `gemini-models` | 7 |
+| `gemini-models` | 8 |
 | `google-ai` | 6 |
 | `workspace-meet` | 1 |
 
@@ -134,8 +134,8 @@ Regular maintenance should:
 - preserve the flat repository layout
 - update `llms-full.txt` and this README together
 
-Last corpus update: 2026-12-18.
-Last maintenance check: 2026-12-18.
+Last corpus update: 2026-12-19.
+Last maintenance check: 2026-12-19.
 
 ## Usage
 
