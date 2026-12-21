@@ -85341,3 +85341,251 @@ Previously, if a BigQuery query in Connected Sheets took longer than 30 minutes 
 
 - Google Docs Editors Help: Analyze & refresh BigQuery data in Google Sheets using Connected Sheets
 - Google Docs Editors Help: Fix problems with BigQuery data in Google Sheets
+
+# Document 580: Welcome to the agentic workspace: introducing the Gemini agent and minis in Google Workspace
+Source URL: https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace
+Product area: workspace-site
+
+# Welcome to the agentic workspace: introducing the Gemini agent and minis in Google Workspace
+
+**Date:** December 9, 2026
+**Author:** Yulie Kwon Kim, VP, Product - Workspace; Chandu Thota, VP, Engineering, Google Workspace
+
+Google Workspace pioneered real-time collaboration by moving documents off desktop hard drives so people could work together from anywhere. Next, Workspace Intelligence connected context across Gmail, Drive, Docs, Sheets, Slides, and Chat to bring ambient AI assistance directly into the flow of work. Today, we are introducing the next defining era of collaboration: the agentic workspace — the place where people and AI agents work side by side.
+
+Until now, AI at work has largely meant in-app copilots — helpful for drafting a paragraph or formatting a slide in a slide deck — or isolated chat tools that force you to export drafts, losing context the moment it is time to collaborate. With the Gemini agent and specialized agents called minis, optimized for Gemini 4 Neon, we are moving beyond in-app assistance to outcome-driven, real-time cross-app execution and human-AI collaboration, all inside the apps your teams already use every day. You give Gemini an objective, rather than step-by-step instructions, and it completes multi-step work across your apps.
+
+Starting today, we are bringing the Gemini agent and minis to Google Workspace apps, expanding access to the standalone Gemini agent experience for Workspace Business plans, and introducing a unified admin console so IT and security teams can govern Gemini across the organization from one place.
+
+## Beyond in-app assistance: how work changes in the agentic workspace
+
+In the agentic workspace, your intent drives the outcome. Instead of manually typing prompts across tabs and tools, you delegate multi-step workflows across apps. Workspace becomes the collaborative canvas where you direct, refine, and approve the result:
+
+- Gmail and Google Chat become orchestration and confirmation surfaces, where you hand off work as it arrives and approve external actions before anything goes out.
+- Google Docs, Sheets, and Slides become live synthesis and creation canvases, where agents build proposals, trackers, and decks that you, your team, and agents can inspect and co-edit in real time.
+- Google Drive serves as personal and institutional memory, storing all artifacts, powering every agent action with the right files and context.
+- Connected enterprise tools via MCP extend your Workspace canvas across the rest of your stack, letting agents coordinate governed, multi-step work across third-party systems like Jira, Microsoft 365, Salesforce, ServiceNow, and Slack through open Model Context Protocol (MCP) standards.
+
+Because Gemini is grounded by Workspace Intelligence on your active projects, team conversations, and priorities, it starts with the context you already have, with persistent cloud execution. Scheduled, recurring, and long-running workflows keep moving even after you close your laptop. Any team can also turn a proven process into a reusable skill in plain language, so colleagues can run it safely under their own permissions.
+
+## Turn incoming work into one-click delegation
+
+Real work rarely arrives as a tidy project ticket; it shows up in an urgent email or a team thread. Gmail’s AI Inbox detects what needs your attention and lets you delegate multi-step work to Gemini in a single click.
+
+When a critical customer email lands before a key meeting, it surfaces at the top of your AI Inbox. One click has Gemini pull the latest timeline from Drive and stage a contextual reply for you to review and send. You can hand off heavier workflows the same way: Ask Gemini to consolidate a month of vendor email threads into a structured Sheets budget tracker, synthesize two weeks of project threads into a Slides executive summary, or help triage your inbox after time off.
+
+Surface priority tasks in AI Inbox and hand off multi-step work to Gemini in one click.
+
+"Gemini gives our agency a superpower to take ideas from 'dream it' to 'done' faster than ever," said Aaron Mazze, principal and founder of creative agency Inveniv. "While our team owns the creative spark and direction, Gemini handles the heavy multi-step lifting across Gmail, Docs, Drive, and Slides, from turning meeting follow-ups into full user guides to updating pitch decks. That frees us to be more daring and take on bigger opportunities."
+
+## Coordinate across organizations with human-in-the-loop controls
+
+Some of the most time-consuming work happens across company boundaries. Setting up an external meeting takes more than finding an open calendar slot — it requires knowing who belongs in the room and managing the back-and-forth.
+
+Ask Gemini: "Set up the client visit for next week, usual team, plus the new vendor contact." Gemini identifies the right people from past threads and meetings, drafts the outreach, and pauses at a clear confirmation gate. You review the draft and click ‘approve.’ The email goes out as you, Gemini tracks the replies, finds a time that works for everyone, and checks in once more before sending the calendar invite.
+
+Delegate cross-company scheduling to Gemini while keeping final approval in your hands.
+
+When you want a dedicated space to kick off larger projects or check on ongoing work, the standalone Gemini agent brings your Workspace context, persistent memory, and team skills into one prompt window for research, analysis, media, and code. It is gradually rolling out across the web and mobile, with a native desktop app following shortly after.
+
+## Introducing “minis”: an agent model built for privacy and teamwork
+
+While the Gemini agent supports you across your entire Workspace, minis are specialized agents built for a focused function, role, or ongoing project — either privately for you or shared with your team.
+
+Bringing autonomous agents into an organization raises an immediate security question: If an agent can see all of your private emails and unread drafts, and also message anyone inside or outside your company, how do you prevent an accidental data leak?
+
+Unconstrained agency is a risk no business can accept. That is why the agentic workspace is built around a dual-agent model, with clear architectural and contextual separation between personal agents and coworker agents — matching each agent’s identity and data boundary to the job it does.
+
+- Your Gemini agent and personal minis operate under your individual Workspace identity for private, behind-the-scenes work. A personal mini acts as a focused specialist for one part of your role, with persistent memory and access only to the tools and files you grant it — such as a brand-voice specialist grounded in your style guide and past campaigns. It stays inside your personal boundary and cannot send external communications without your explicit approval.
+- Team minis are dedicated coworker agents that collaborate across your team on standing functions, roles, or projects. Each team mini gets its own verified Workspace account, email address (name@agents.yourcompany.com), Drive storage, Calendar, and cloud computer. A new team mini always starts with zero access to your private data. You onboard it like a new teammate: Share specific Drive folders, forward relevant email threads, or invite it into a Chat space, so it sees only the context required for its role.
+
+We are starting to roll out minis in preview, starting with team minis. Support for personal minis and multi-user collaboration for team minis across Chat, Docs, and email will follow in waves over the coming weeks.
+
+At Logitech, early testers are already putting this dual-agent model into practice. As Chief AI Officer Eric Porres said: "Gemini moves Google Workspace from asking a question to handing off the job. Our early testers at Logitech give each agent its own inbox and a seat in team chats, and we manage them the way we'd onboard a new hire: clear asks, close review, and a lot of feedback."
+
+## Agentic co-presence: collaborating with AI inside your work, not beside it
+
+Multiplayer co-presence, or seeing teammates’ cursors, comments, and edits happen live, has always defined Google Workspace. Agentic co-presence brings AI onto that same collaborative canvas, so you no longer have to juggle a separate sidebar or copy-paste between windows.
+
+## Team up in Google Chat or co-edit live inside Google Docs
+
+Because a team mini has a real Workspace account, you or your teammates can @mention it right in a Chat space to draft checklists, triage issues, answer questions, or deliver finished files — with the whole team seeing progress and results in the thread.
+
+That same live collaboration carries right into Google Docs. Highlight a passage in a Doc and @mention your mini in a comment. You see its cursor move through the document in real time as it proposes suggested edits and replies in the margin, working under its own attributable identity with every change tracked in version history.
+
+## Enterprise trust by design: human-in-the-loop and human-over-the-loop
+
+Autonomous work only scales when both everyday users and security leaders remain in complete control. We pair human-in-the-loop (HITL) confirmation gates for end users with human-over-the-loop (HOTL) fleet supervision for IT and security teams, backed by a defense-in-depth security architecture.
+
+- Safety defenses: Built-in and IT-configurable protections help filter malicious instructions and untrusted context, while code execution and web browsing run inside isolated, temporary sandboxes to contain the blast radius of unintended actions.
+- Deterministic guardrails: Because every agent carries a verified identity, IT-defined access, collaboration, and grounding policies are enforced before context reaches the model, and external tool traffic routes through an agent gateway for inspection and auditing.
+- Governance and privacy controls: As always, your Workspace content is not reviewed by humans or used to train foundational Gemini models without explicit permission. Built-in, baseline sensitive-data detectors help protect content at launch, and admins can configure granular HITL rules, view usage and spending, and apply specialized compliance controls with full audit trails (with custom DLP policies coming soon).
+
+For enterprise IT leaders, bringing the Gemini agent to Workspace removes a major hurdle to adopting AI. "What stood out to us is how Gemini runs as one shared layer across Google Workspace,” said Adam Nerell, CIO at Humana AB, “while respecting the security standards we already rely on. Having that foundation built in from day one makes it much easier for our teams to evaluate new AI capabilities with confidence."
+
+For technical details on our security architecture, read the Gemini agent governance whitepaper.
+
+## One unified admin console for Gemini
+
+To manage these controls across your entire fleet of users and agents, we are introducing a unified admin console (gemini.admin.google.com) built specifically for Gemini. IT and security teams get a simplified control plane to govern Gemini across interfaces, manage minis and their designated managers, enforce access and compliance policies, and monitor usage and spending across the organization. For example, the ability for users to create team minis is off by default for enterprise organizations, and administrators can turn it on for specific groups. Organizations running across hybrid environments can also manage agent identities natively with Google Cloud Identity and Microsoft Entra ID (read more on enterprise identity and multi-cloud governance in the Google Cloud blog).
+
+Govern Gemini, minis, policies, and usage across the organization from gemini.admin.google.com.
+
+## Getting started with the agentic workspace
+
+Starting today, the Gemini agent is gradually rolling out to new self-service customers on Google Workspace Business Standard and Business Plus plans (inside Workspace apps and the standalone Gemini agent on web and mobile), and to customers on Business Starter plans (standalone Gemini agent on web and mobile only). Get started today.
+
+Existing customers on eligible Business and Enterprise plans will phase in over the coming weeks — or can join the Gemini Beta program for accelerated access (starting with Plus plans). Additional residency and compliance controls for regulated organizations are rolling out progressively in early 2027. This initial rollout excludes Enterprise Starter, Google Workspace for Education, and personal Google One accounts. Contact sales to learn more.
+
+Collaboration has always been about removing the friction between a team’s intent and its impact. By uniting cross-app agentic execution, an identity-safe dual-agent model, and real-time agentic co-presence under enterprise governance, the agentic workspace frees your teams to focus on what humans do best: creative problem-solving, strategic judgment, and meaningful outcomes.
+
+# Document 581: Google Antigravity and new AI discovery hub come to Google Workspace
+Source URL: https://workspace.google.com/blog/product-announcements/google-antigravity-and-new-ai-discovery-hub-come-to-google-workspace
+Product area: workspace-site
+
+# Google Antigravity and new AI discovery hub come to Google Workspace
+
+**Date:** December 16, 2026
+**Author:** Chandu Thota, VP, Engineering, Google Workspace; Varun Mohan, Senior Director, Engineering, Google DeepMind
+
+Over the past few weeks, we have been focused on bringing Google Antigravity and Gemini 4 Neon directly to Google Workspace. Following last week's gradual rollout of the Gemini agent and the introduction of minis, we are now making it simpler for technical teams to build with our latest AI models and coding agents using their existing work accounts.
+
+Today, we are rolling out two updates for Workspace customers: Simpler user access to Antigravity with straightforward admin controls, and the new AI discovery hub, which gives users a clear view of their approved AI tools.
+
+## Flexible plans for teams
+
+Starting today, eligible Workspace customers can purchase Antigravity through Gemini for business via a Team plan (Standard or Premium), opt-in pay-as-you-go prepaid credits, or a combination of both.
+
+For those who already know our individual plans, the structure will look familiar. Team Standard includes generous Gemini model entitlements for Antigravity usage, comparable to Google AI Pro; and Team Premium includes 5x the quota of Team Standard with Antigravity entitlements, comparable to Google AI Ultra ($100/month). Both include access to Gemini under one seat, so teams do not need to manage separate subscriptions.
+
+Organizations will soon be able to mix and match Team Standard and Premium licenses across users, for example, Standard for everyday work along with Premium for developers running heavier agent workflows. Customers that prefer to pay strictly for usage can turn on pay-as-you-go credits with no additional seat fee.
+
+When a busy sprint pushes usage past a Team plan's included quota, work does not have to stop. Organizations can opt into pay-as-you-go prepaid credits so overages, and third-party AI model usage, draw automatically from a prepaid balance. Third-party models are turned off by default across all plans and are available on a pay-as-you-go basis only after an administrator enables prepaid credits and allows third-party model usage (not available on Workspace Business Starter or Enterprise Starter plans). Because usage stays within prepaid credits (with optional monthly auto-reload caps), administrators can keep spend predictable.
+
+## Simpler to use, with no Google Cloud setup
+
+We also wanted to remove the setup overhead that can slow teams down. Using Antigravity with a Workspace account beyond the limited starter quota no longer requires opening the Google Cloud console, creating a project, or configuring IAM permissions.
+
+Once a Workspace administrator enables a Team plan or turns on pay-as-you-go prepaid credits, developers can simply download or update the Antigravity desktop app (minimum version 2.41.1) or the Antigravity CLI (minimum version 1.5.31) and sign in with their existing Workspace account. From there, they can work with coding agents in their repositories and terminals across the editor, Agent Manager view, and parallel workflows.
+
+Developers can now easily sign in to Antigravity with their existing Workspace account and use it without a Google Cloud setup.
+
+If an organization has not yet turned on a Team plan or prepaid credits, developers can send a quick upgrade request directly from Antigravity. Their Workspace administrator receives an email with a direct link to enable a Team plan or add prepaid credits in a few clicks.
+
+Antigravity is available today for eligible Workspace customers as an additional Google service under updated Antigravity terms and the Google Privacy Policy. Your Workspace content is not used to train foundational Gemini models without explicit permission. We are working to bring full Google Cloud terms and additional enterprise compliance controls soon.
+
+## Manage settings and budgets in the admin console
+
+Administrators can now manage Antigravity developer controls and budgets in Gemini’s admin console, including the ability to:
+
+- Manage developer settings: Choose allowed AI models, set permission presets (including sandboxing), and configure built-in browser and MCP server controls organization-wide in one place.
+- Control prepaid budgets and usage: Turn on pay-as-you-go prepaid credits, set optional monthly auto-reload limits, and review usage (note: Workspace seat licensing and assignments remain in the Google Admin console).
+- Share downloads with developers: Share Antigravity desktop and CLI downloads directly with developers (note: turning Antigravity access on or off, along with core Workspace identity, directory, and security controls, remains in the Google Admin console).
+
+From Gemini’s admin console, administrators can configure Antigravity developer controls, manage pay-as-you-go usage and prepaid credits, and share desktop downloads with their developers.
+
+## See what is available in the AI discovery hub
+
+To help users in eligible Workspace organizations easily find and use Antigravity and other available AI apps and features, we are rolling out the AI discovery hub, where they can:
+
+- Open approved AI apps in one place: Launch AI apps directly from the hub, including Antigravity, Gemini, and Gemini Notebook.
+- Find built-in Workspace AI features: See capabilities already available in everyday Workspace apps, such as "Help me write" in Docs, live speech translation in Meet, and Audio Overviews in Drive, with direct links to try them.
+- Check active models and plan access: View the featured Google AI model alongside other Google and third-party models enabled by their organization.
+
+The AI discovery hub gives users one view of available AI apps like Google Antigravity, built-in Workspace AI features, and enabled models.
+
+## Get started today
+
+Team plans and pay-as-you-go credits are available to Workspace Business and Enterprise customers who buy directly from Google on automatic online billing. Invoiced, reseller-managed, and legacy Workspace accounts are not supported at this time; please read the documentation.
+
+Here is how to get started today:
+
+- For developers: Download or update to the Antigravity desktop app (minimum version 2.41.1) or the Antigravity CLI (minimum version 1.5.31) at antigravity.google/download and sign in with a Workspace account. If the organization has not yet purchased a Team plan or turned on prepaid credits, use the in-app prompt to send an administrator a setup link. View available AI apps in the AI discovery hub.
+- For existing Workspace administrators: Use the Google Admin console to turn Antigravity access on or off, add seats on a Team plan (Standard or Premium), and view the organization's AI footprint. Access Gemini’s admin console (or read the documentation) to configure Antigravity developer controls and, optionally, turn on pay-as-you-go prepaid credits.
+- For new teams and larger enterprises: Compare plans and sign up online at antigravity.google/pricing.
+
+# Document 582: Upskill Sales, HR, and Support teams with AI Boost Bootcamp
+Source URL: https://workspace.google.com/blog/ai-and-machine-learning/upskill-sales-hr-and-support-teams-with-ai-boost-bootcamp
+Product area: workspace-site
+
+# Upskill Sales, HR, and Support teams with AI Boost Bootcamp
+
+**Date:** December 1, 2026
+**Author:** Deanne Chen, Google Workspace with Gemini Product Marketing Manager
+
+Giving teams access to AI is only step one: Real impact comes when teams know how to apply AI to their specific roles every day.
+
+That’s why we’re expanding AI Boost Bootcamp 201 on Google skills with three new role-based courses: Gemini for Sales 201, Gemini for HR 201, and Gemini for Customer Service 201.
+
+Joining our marketing 201 and knowledge worker 101 courses, these free upskilling videos help business leaders:
+
+- Move from basic AI literacy to role-specific impact: Show employees how to apply Gemini to their team’s actual workflows, not just generic tasks.
+- Upskill teams in just 15 minutes per course: Share bite-sized, two-minute videos by use case — or the full 15-minute course — that fit easily into a busy workday.
+
+Bridge the gap between AI strategy and daily work
+
+91% of organizations now have an AI-first strategy, but only 42% have realized their goals in daily work, according to our latest survey data. Why the gap? Because most organizations are stuck in the scaling phase, where they’ve rolled out tools or taught general time-saving tips. Organizations in the transformative phase are tailoring AI around each department’s specific processes.
+
+Each AI Boost Bootcamp 201 course walks through practical, high-impact workflows tailored to your teams:
+
+- Gemini for Sales 201 → Move deals forward faster: Analyze pipeline health with interactive dashboards in Google Sheets canvas and build custom, editable pitch decks in Google Slides.
+
+Turn CRM exports into an interactive sales pipeline dashboard using Google Sheets canvas in Gemini for Sales 201.
+
+- Gemini for HR 201 → Personalize recruiting and onboarding: Automate candidate email triage with Workspace Studio and turn dense policies into engaging onboarding videos in Google Vids.
+
+Convert dense HR policy decks into narrated onboarding videos with an AI avatar and script editor in Google Vids.
+
+- Gemini for Customer Service 201 → Resolve issues and train reps: Draft tailored responses to complex inquiries, spot ticket trends in Sheets canvas, and turn troubleshooting docs into visual training decks in Slides.
+
+Turn technical release notes into visual support training decks with Gemini in Google Slides.
+
+- Build custom AI agents across roles: Each course also shows how teams can create custom agents in Gemini for repeatable needs, like coaching sales reps before client calls or guiding support escalations.
+
+Roll out structured AI learning across your organization
+
+Adapted from Google’s own internal training, AI Boost Bootcamp gives leaders a ready-made curriculum where employees can complete hands-on lessons and earn a shareable badge.
+
+Get started today on Google Skills: Share the 201 courses for Sales, HR, Customer Service, and Marketing with your teams.
+
+# Document 583: Built for trust and control: New AI agent protections and developer tools in Google Workspace
+Source URL: https://workspace.google.com/blog/product-announcements/built-for-trust-and-control-new-ai-agent-protections-and-developer-tools-in-google-workspace
+Product area: workspace-site
+
+# Built for trust and control: New AI agent protections and developer tools in Google Workspace
+
+**Date:** November 24, 2026
+**Author:** Yulie Kwon Kim, VP, Product - Workspace
+
+People and businesses trust Google Workspace with their most confidential data, from personal identity and financial records to board materials and deal plans. For over 20 years, we’ve protected this data for over 4 billion users and more than 13 million organizations by blocking >99.9% of spam, phishing, and malware, providing security controls, and following a core principle: your data is yours, and you should always know and decide who can access it.
+
+AI agents now connect directly to your emails, documents, calendars, and apps. While highly useful, they can also use access tokens to take unintended actions, move your data to external tools without your visibility, exfiltrate or alter data at machine speed before an admin can react, or become an insider risk when they are compromised. Because traditional APIs and access models were built for human-paced predictable software, they cannot effectively secure this frontier. Building on our latest Google Cloud security updates, here is how we give organizations the visibility and control to safely govern agentic access to their data.
+
+## Now generally available: Workspace MCP servers and CLI
+
+To modernize how agents interact with your data in Workspace, we’re making the Workspace Model Context Protocol (MCP) servers and CLI generally available. These are now two Google-managed, secure-by-default front doors for AI agents in Workspace:
+
+- Workspace MCP servers: Built on the open MCP standard so cloud and web agents can work across Gmail, Google Drive, Docs, Sheets, Slides, Calendar, Chat, and Tasks out of the box (with Keep coming soon). Rather than downloading emails and files line by line, MCP tools return relevant context inside Workspace’s security boundary.
+- Workspace CLI: Built for local and desktop agents and workflow automation, giving teams scoped sign-in and IT-governed guardrails without unmanaged workarounds.
+
+For Workspace customers, agent governance is built in from day one: user confirmations, data loss prevention (DLP) rules, access controls, and audit logging help IT and security teams monitor and manage agent actions.
+
+## Six protections built for Workspace customers
+
+Your teams want the most helpful AI agents in the collaboration tools they use every day, while IT teams need confidence that company data stays protected. Whether it’s from Gemini or external AI agents, access to your Workspace data should be visible, controlled, and yours to revoke:
+
+1. Governed MCP and CLI agent access with policy checks on every request: Your security team needs every AI agent to play by the same rules rather than bypassing oversight through traditional interfaces designed for people and apps. Our new Workspace AI Tools Addendum now requires AI agents to connect through the Workspace MCP servers or CLI instead of traditional REST APIs (technical enforcement begins on February 1, 2027). This helps ensure that every call is checked against your organization’s Workspace permissions, DLP rules, and classification labels.
+2. Clear agent identities and limits: Employees and admins need to know in consent screens and the admin console whether a tool is a traditional app or an AI agent. External AI agents must use dedicated OAuth client IDs, paired with least-privilege scopes, time-limited approvals (coming soon), and usage quotas (billing begins on April 1, 2027).
+3. People stay in charge of high-impact actions: Employees expect help from AI while being able to review and confirm consequential actions, like sending external emails, changing Drive sharing permissions, or making bulk edits. External agents will now obtain user confirmations that adhere to the IT-defined policies in Workspace. This helps IT teams enforce compliance across all agents that access their data.
+4. Clear visibility and revocation where teams already work: Similar to traditional apps, Workspace administrators can view, control, audit, and revoke AI agents using the admin console. We will soon add the ability for users to view AI agent activity and revoke access to their emails and documents.
+5. Boundaries for your most sensitive emails and files: Your teams handle confidential work that must stay off-limits to external agents. Coming soon, AI access restrictions will allow admins and users to block external AI agents from accessing messages in Gmail and specific files and folders in Drive, building on Workspace DLP and client-side encryption capabilities.
+6. Strict rules on your data beyond Workspace: Business leaders need assurance that letting an external AI agent summarize a file or email in Workspace will not result in giving away company IP. Our Workspace AI Tools Addendum prohibits using AI agents and other access tools for certain activities that could raise security risks, including no permanent raw storage or model training, removal of derived data within a strictly defined window, mandatory deletion of your data when you disconnect, and using AI agents to scrape Workspace APIs.
+
+## What to do next
+
+These guardrails help business and IT leaders say yes to AI agents with visibility and control:
+
+- Workspace administrators: Manage agent access, define user confirmation rules, and view agent activity logs in the admin console.
+- Developers: Start building with the Workspace MCP and CLI configuration guide, implement user confirmations via MCP, and review the Workspace AI Tools Addendum.
+
+With these protections, we provide organizations with the agent visibility and governance controls they need, while equipping developers with a streamlined way to connect AI agents with Workspace. Learn more about the built-in security, governance and cost controls in the Gemini agent.
