@@ -13,8 +13,8 @@ This repository intentionally keeps the public structure minimal: no documentati
 
 `llms-full.txt` contains:
 
-- 583 official source documents
-- 583 preserved source URLs
+- 587 official source documents
+- 587 preserved source URLs
 - original document titles
 - product / coverage area metadata
 - extracted source content only
@@ -46,7 +46,7 @@ The corpus currently includes pages from these source bases:
 | `https://developers.google.com/workspace` | 35 |
 | `https://support.google.com/docs` | 31 |
 | `https://support.google.com/a` | 26 |
-| `https://support.google.com/workspace-studio` | 21 |
+| `https://support.google.com/workspace-studio` | 25 |
 | `https://workspace.google.com/resources` | 20 |
 | `https://workspace.google.com/learning` | 18 |
 | `https://support.google.com/gemini` | 23 |
@@ -85,7 +85,7 @@ The corpus currently includes pages from these source bases:
 | Theme | Pages |
 |---|--:|
 | `workspace-site` | 172 |
-| `workspace-studio` | 32 |
+| `workspace-studio` | 36 |
 | `chat-developers` | 29 |
 | `chat` | 24 |
 | `gemini-apps` | 28 |
@@ -134,8 +134,8 @@ Regular maintenance should:
 - preserve the flat repository layout
 - update `llms-full.txt` and this README together
 
-Last corpus update: 2026-12-21.
-Last maintenance check: 2026-12-22.
+Last corpus update: 2026-12-23.
+Last maintenance check: 2026-12-23.
 
 ## Usage
 

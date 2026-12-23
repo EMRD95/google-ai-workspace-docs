@@ -85589,3 +85589,733 @@ These guardrails help business and IT leaders say yes to AI agents with visibili
 - Developers: Start building with the Workspace MCP and CLI configuration guide, implement user confirmations via MCP, and review the Workspace AI Tools Addendum.
 
 With these protections, we provide organizations with the agent visibility and governance controls they need, while equipping developers with a streamlined way to connect AI agents with Workspace. Learn more about the built-in security, governance and cost controls in the Gemini agent.
+
+# Document 584: Learn how skills work in Google Workspace & Google Workspace Studio
+Source URL: https://support.google.com/workspace-studio/answer/17307546?hl=en
+Product area: workspace-studio
+
+# Learn how skills work in Google Workspace & Google Workspace Studio
+
+Important:
+
+- Skills are gradually rolling out so you may not have access yet.
+- Your Workspace Admin controls if you can access skills and/or share skills with users outside your organization. If you can't find skills in your Workspace Studio page or access certain functionalities below, contact your Workspace Admin.
+
+Skills are customizable reusable instructions that you give Gemini to accomplish tasks. You can use skills for things like:
+
+- Form filling: You can create a "Fill out this template" skill that can create copies of a product, event, or partnership proposal file, and fills it out on your behalf.
+- Brand consistency: You can create a "Brand Guidelines" skill that can create or revise documents, slides, and emails based on your brand voice.
+- Cross-app utility: After you create a skill, you can use it across Gemini in Workspace apps like Gmail, Chat, Docs, and Slides for enhanced productivity.
+
+To use your skill after you create it, open it inside Workspace Studio or access it from the Gemini side panel in other apps. You can also find it in the “Ask Gemini with skills” side panel in Workspace Studio.
+
+## Quick links
+
+- Create & manage skills in Workspace Studio
+- Create & collaborate on a skill inside Google Docs
+- Use skills in your flows
+- Trigger flows with your skills
+- Use custom skills in Workspace apps
+
+## Create & manage skills in Workspace Studio
+
+You can create a skill in two ways:
+
+- Create a skill from scratch with custom instructions.
+- Use a pre-created template for common tasks.
+
+Create a skill:
+
+- To create a skill from scratch: 
+
+1. Go to Google Workspace Studio.
+2. On the left, click Skills.
+3. Click Create .
+4. In the skill builder chat window, enter a description of what you want the skill to do.
+5. Review the generated skill instructions and make any adjustments needed. 
+
+Tip: To reference specific context (such as templates or style guides), save your reference files in Google Drive and paste their direct links into your skill instruction set.
+6. Optional: Select the sources Gemini can use to find information: 
+
+1. At the bottom of the skill builder, click Add .
+2. Click Gemini search settings.
+3. Under "Where Gemini can search," check the sources you want Gemini to access: 
+
+- Drive (checked by default)
+- Gmail
+- Chat
+- Calendar
+- Web (checked by default)
+
+Tip: You can’t directly attach local or reference files to a skill. To reference external context or documentation, save your reference files in Google Drive and paste direct links into your skill instruction set.
+7. Optional: Test your skill before enabling it. In the skill builder chat box, describe a scenario and review how the skill responds.
+8. Click Turn on .
+
+- To create a skill using a template: 
+
+1. Go to Google Workspace Studio.
+2. On the left, click Skills.
+3. Under "Templates," select a skill.
+4. Observe the action button displayed for the template: 
+
+- If the button says "Turn on": This action immediately turns on the skill and directs you to the skill editor where you can test it. You can also make edits and then click Update at the top right.
+- If the button says "Customize": Click it to review the instructions. If the template is suitable, click +Add to my skills. You can then modify the skill within the editor and click Turn on when ready.
+
+Share a skill:
+
+- You can share a link to allow others to make a copy of your skill. A copy includes the latest setup, text and email addresses, and copies of referenced flows. 
+
+Tip: If your skill instruction set includes direct links to reference files in Google Drive, make sure the people you share the skill with also have permission to access those files in Drive.
+- Anyone with the link can find your email address as the skill creator. 
+
+1. Go to Google Workspace Studio.
+2. On the left, click Skills.
+3. Under "My skills," click the skill you want to share.
+4. At the top left, click Share Private My organization.
+5. Click Copy link . 
+
+- You can only share skills that are turned on.
+
+Update a skill:
+
+1. Go to Google Workspace Studio.
+2. On the left, click Skills.
+3. Under "My skills," click the skill you want to update.
+4. Make the required updates.
+5. Click Update.
+
+Turn off or delete your skills:
+
+1. Go to Google Workspace Studio.
+2. On the left, click Skills.
+3. Under "My skills," click the skill you want to turn off or delete.
+4. Click Turn off or Delete .
+
+## Create & collaborate on a skill inside Google Docs
+
+Important: To create and save your skill, make sure to complete Steps 8 and 9 below. If you only generate instructions in Step 5, your skill won’t be created or saved.
+
+1. On your computer, open a doc in Google Docs.
+2. At the top right, click Ask Gemini with skills .
+3. Click Tools Skill builder .
+4. In the prompt box, describe the skill you want to create. Then, review the skill instructions that Gemini generates.
+5. Optional: Edit the generated instructions as needed.
+6. Share the Google Doc file with others.
+7. When you’ve all agreed on the skill, click Make this skill in Studio . 
+
+- This creates a copy of the skill for each collaborator who clicks this option.
+8. When you’re redirected to Workspace Studio with the new preloaded skill, to enable the skill, at the top right, click Turn on.
+
+If you make updates or enhance your skill instructions in Google Doc, you can sync these instructions inside Workspace Studio. To sync updates from your document, at the top right of your skills page, click More options Sync with Docs .
+
+Tip: If you have your skill open already, the sync option won't show unless you refresh your page.
+
+## Create & edit skills using Gemini in Workspace Side panel
+
+To build or edit a skill, chat with Gemini in the Gemini in Workspace side panel in Docs, Slides, Drive, Gmail, or Ask Gemini with skills in Chat.
+
+For example, in the Gmail side panel, you can type: “Create a skill that scans incoming customer emails and drafts a reply using our standard refund policy.” Gemini creates the instructions and sets up the skill directly.
+
+To manage your skill once Gemini creates it, you can:
+
+- Edit your skill: Chat with Gemini in the Workspace Studio side panel, or if you prefer to edit your skill, click Open in Studio.
+- Test run: To test the skill and populate a prompt in the Gemini in Workspace side panel, complete the prompt and click Test run.
+- Turn on: To activate the skill, click Turn on. You can then @mention your skill in the Gemini in Workspace side panel and add it to an “Ask Gemini with skills” step in a Workspace Studio flow.
+
+## Use skills in your flows
+
+If you use Workspace Studio flows to automate certain tasks, you can add a skill into the flow. For example, to make sure your automated email responses match your brand's tone and communication guidelines, add a "Client Communication" skill to your Ask Gemini with skills step.
+
+A skill directs how Gemini acts within its current capabilities. It doesn't grant Gemini new powers like to create images if the tool doesn't already support it.
+
+To use one of your skills inside your Workspace Studio flows:
+
+1. Turn on the required skill.
+2. When you're inside the flow creation process, click Add .
+3. Add Ask Gemini with skills as one of the steps inside your flow. Then either: 
+
+- Enter a prompt: Replace the pre-populated prompt with the prompt you copied from the “Ask a Gem” step.
+- (Gemini Beta users) In the "Skills" box, enter your skill's name to select one or more skills to give Gemini customized expertise.
+4. Optional: Select the sources you want Gemini to use while it assists with the flow. You can give Gemini access to: 
+
+- Specific sources, for example, specific Google Drive files
+- Entire Workspace content
+- Your Google search
+- All aforementioned sources combined
+5. Click Save.
+
+Tip: To learn more about the various starters and steps you can use inside a flow, go to Guide to Starters and Steps in Workspace Studio. 
+
+## Trigger flows with your skills
+
+If you use flows that start with a "Start manually" starter step, you can add those flows directly into your skill. This allows you to give custom instructions to extract or generate data. Then, it instantly passes that data into a flow to automate actions, like updating a CRM or drafting a document.
+
+To use this flow inside your skill:
+
+1. Create and turn on a flow that uses the Start manually starter. Give your custom input fields a "Data name" but leave the "Default value" empty.
+2. Create a skill that can extract the specific details from resources like emails, chat conversations, and documents, to feed into the default value field.
+
+For example, in your skill instructions, you can write "Read the currently open email thread and extract the customer's name. Once you've extracted the name, pass the details onto the flow and run the Sales CRM flow."
+
+When you invoke this skill in your Workspace apps, the user's name is extracted and passed to your flow to execute the downstream steps.
+
+## Use custom skills in Workspace apps
+
+You can use skills in Workspace apps in 2 ways:
+
+Mention a specific skill
+
+1. In Google Docs, Slides, Drive, Gmail, or Chat, click Ask Gemini with skills .
+2. In the prompt box, enter: `@`.
+3. Type the skill name.
+4. Select the skill from the suggestions.
+5. Enter your prompt.
+
+Let Gemini determine the skill needed
+
+Describe your goal in natural language. Gemini detects your intent and selects the right skill for you.
+
+1. In Google Docs, Slides, Drive, Gmail, or Chat, click Ask Gemini with skills .
+2. In the prompt box, describe the task you want to accomplish. 
+
+- Allow Gemini to choose the best skill or set of skills to complete your request.
+
+Important: If a prompt requires access to a source you haven't selected, Gemini displays: “To complete this request, Gemini needs access to [service].” To address this:
+
+1. In the Gemini in Workspace side panel, click Add Gemini search settings.
+2. Under “Where Gemini can search,” check the box next to the missing source.
+
+# Document 585: How Gems transition to skills impacts Workspace Studio flows
+Source URL: https://support.google.com/workspace-studio/answer/18336943?hl=en
+Product area: workspace-studio
+
+# How Gems transition to skills impacts Workspace Studio flows
+
+In Google, Gems are transitioning to skills. This change enables you to combine multiple skills at once and invoke custom skills directly within an existing Gemini chat, without having to switch to an isolated Gem chat.
+
+As part of this transition, Gems are being removed from Google Workspace Studio:
+
+- Now: You can no longer add "Ask a Gem" steps to newly created or existing flows. However, existing flows with "Ask a Gem" steps remain fully functional and editable until deprecation.
+- Starting March 2027: Flows with an "Ask a Gem" step will stop working. To keep your flows running, replace the "Ask a Gem" step with an "Ask Gemini" step before this date.
+
+On this page:
+
+- [Start here if you have skills access] Rebuild your Gem as a Workspace Studio skill.
+- [Start here if you don’t have skills access] Update flows that have an "Ask a Gem" step. 
+
+- Tip: Skills in Workspace are gradually rolling out over the next month so you can also choose to wait before updating your "Ask a Gem" step.
+- Share a skill
+
+## Rebuild your Gem as a Workspace Studio skill
+
+Important: Skills in Workspace Studio are rolling out gradually, starting October 5, 2026. If you don't have access to skills, or if you don't need customized skills, skip to update your flows that have an "Ask a Gem" step to keep your flows working with standard "Ask Gemini" steps.
+
+1. Go to Google Workspace Studio.
+2. On the left, click Skills.
+3. Click Create . 
+
+1. Copy your Gem instructions.
+2. Paste them into the chat window of the skill builder or directly into the skill instructions. For best results, you can: 
+
+- Add context: Upload reference files or link to Google Drive folders that contain the best standard for the task.
+- Define outpu t: Teach the skill how to respond. For example, “Provide a bulleted list of risks and a final Go/No-Go recommendation.”
+3. Review the generated skill instructions. You can make any adjustments needed.
+4. Optional: You can test your skill before you enable it. In the skill builder chat box on the left, provide additional details and ask the skill builder tool to test your skill.
+5. Click Turn on .
+
+Tips:
+
+- You can now @mention your skill in the Gemini in Workspace side panel and add it to an “Ask Gemini” step in a Workspace Studio flow. Learn how skills work in Google Workspace Studio.
+- If your flow used a view-only Gem that was shared with you, reach out to the owner so they can share the skill with you instead.
+- If your Gem has already been converted to a Gemini app skill in the Gemini app: 
+
+1. Go to Gemini.google.com.
+2. Click Settings Skills.
+3. Copy the instructions.
+4. Paste it into the Workspace Studio skill.
+
+## Update flows that have an “Ask a Gem” step
+
+1. Go to Google Workspace Studio.
+2. Click Flows .
+3. For flows that have an “Ask a Gem” step: 
+
+1. Click on the flow.
+2. Make a copy of your prompt.
+3. Click +Add Step.
+4. Select Ask Gemini. For some users, this step will be named "Ask Gemini with skills."
+5. Move the “Ask Gemini” step above your “Ask a Gem” step. 
+
+- Click Manage step Move up.
+6. Configure the “Ask Gemini” step: Either: 
+
+- Enter a prompt: Replace the pre-populated prompt with the prompt you copied from the “Ask a Gem” step.
+- (Gemini Beta users) In the "Skills" box, enter your skill's name to select one or more skills to give Gemini customized expertise.
+- Optional: Select the sources you want Gemini to use while it assists with the flow. You can give Gemini access to: 
+
+- Specific sources, for example, specific Google Drive files
+- Entire Workspace content
+- Your Google search
+- All aforementioned sources combined
+7. Once you’re confident that your “Ask Gemini” step is correctly configured, next to the “Ask a Gem” step, click Manage step Delete.
+4. Update any subsequent steps after “Ask Gemini” that used the “Ask Gem” variable and replace it with the new “Ask Gemini” variable.
+
+## Share a skill
+
+If you previously shared a Gem with someone and want them to have access to your updated skill, you can share a link for them to create a copy. A copy includes the:
+
+- Latest setup
+- Referenced files
+- Text and email addresses
+- Copies of referenced flows
+
+Anyone with the link can find your email address as the skill creator.
+
+To share a skill:
+
+1. Go to Google Workspace Studio.
+2. On the left, click Skills.
+3. Under “My skills,” click the skill you want to share.
+4. At the top left, click Share Private My organization.
+5. Click Copy link . 
+
+- You can only share skills that are turned on.
+
+# Document 586: Get started with agents in Google Workspace
+Source URL: https://support.google.com/workspace-studio/answer/18991145?hl=en
+Product area: workspace-studio
+
+# Get started with agents in Google Workspace
+
+Feature availability
+
+Rolling out to Gemini Beta for existing Workspace customers on Enterprise Plus, Enterprise Standard, Business Plus, and Business Standard. New Workspace customers on Business Standard and Business Plus licenses will also receive access to these features as part of their Workspace offering. Your administrator controls access to Gemini Beta for your organization.
+
+With agents in Google Workspace, you can delegate multi-step work, automate recurring workflows, and use custom AI assistants across Google Workspace Studio, Gmail, Google Docs, Google Slides, Google Chat, Google Calendar, Google Drive, and Google Voice.
+
+In this article:
+
+- What you can do with agents in Google Workspace
+- Understand agent types
+- Find and manage Gemini agent memory in Workspace Studio
+- Customize agents with routines, skills, and external connectors
+- Important disclosures, safety guardrails, and limitations
+
+## What you can do with agents in Google Workspace
+
+Agents in Google Workspace help you move from single prompts to completing goal-driven, multi-step tasks across your daily tools:
+
+- Delegate multi-step background tasks: Describe your goal in plain language—such as researching a topic, drafting a proposal, triaging emails, organizing Drive folders, or coordinating a meeting—and let your agent work in the background while you focus on other work.
+- Keep context with agent memory: Agents learn facts, project details, and your communication preferences over time and store them in a structured memory wiki that you can review and edit at any time.
+- (Coming soon) Collaborate with your team: Build custom team minis that have their own Google Workspace account and email address so they can co-edit in Google Docs comments and coordinate tasks by email.
+- Maintain full control with interactive approval cards: Before an agent sends an email, shares a file, updates a calendar event with guests, or modifies data in a connected external app, it pauses and displays an approval card for your confirmation.
+
+Learn more about how to Use agents across Google Workspace.
+
+## Understand agent types
+
+### Gemini agent (default agent)
+
+- What it is: Your universal, pre-configured assistant that is ready to use in Workspace Studio, Gemini in Google Chat, Gmail AI Inbox, and Workspace app side panels. You can also @mention Gemini Agent in docs comments.
+- Identity and permissions: The Gemini agent operates under your individual Google Workspace account and automatically synchronizes with your permissions. To complete a task, it can read Gmail, Drive, Docs, Calendar, Chat, and Voice content that your account can access.
+- Conversation history and tasks: The Gemini agent remembers conversations and context across all Workspace apps. Every background task you start from any Workspace app also appears centrally in Workspace Studio Tasks, and every action appears in Workspace Studio Gemini agent settings Activity.
+
+### Personal minis (custom agents for individual productivity) - Coming soon
+
+- What they are: Custom agents that you build in Gemini for business to handle specialized workflows privately on your behalf.
+- Identity and permissions: Personal agents operate using your Google Workspace account and context across Gmail, Docs, Drive, Calendar, Chat, and Voice.
+- Capabilities: They adapt to your working style, share your personal Skills library with the Gemini agent, and can use administrator-approved external connectors (such as Jira and Slack).
+- Attribution and limits: Actions are taken on your behalf.
+
+### Team minis (custom agents for team collaboration) - Coming soon
+
+- What they are: Custom agents that you build in Gemini for business to serve as shared digital assistants for projects, teams, and cross-functional workflows.
+- Dedicated identity and data isolation: Each team mini has its own Google Workspace account and email address (mini_name@yourdomain.com). To protect your privacy, team minis have no automatic access to your personal emails, chats, Drive files or Voice content—they can only access files, folders, Chat spaces, emails, and Calendar events that are explicitly shared with them. 
+
+- If a user has opted out of certain smart features or personal data-processing toggles in their own settings, their personal preference doesn’t turn off or restrict a team mini’s ability to process data or perform tasks in shared workspaces.
+- Where you can collaborate: You can @mention team minis in Google Docs comments and Drive Viewer comments, message them 1:1 in Google Chat, email or CC them in Gmail, and invite them to Google Calendar events.
+- Attribution and limits: Actions are attributed directly to the mini's standalone account and avatar. You can create up to 8 team minis.
+
+### Compare agent types
+
+Learn how the Gemini agent and minis work across Google Workspace:
+
+| Feature | Gemini agent (default) | Team minis (custom) - Coming Soon | Personal minis (custom) - Coming soon |
+| --- | --- | --- | --- |
+| Setup and limit | Pre-configured by default | Created by you in Gemini for business (up to 8) | Created by you in Gemini for business |
+| Account identity | Your Google Workspace account | Dedicated Google Workspace account and email (mini@yourdomain.com) | Your Google Workspace account |
+| Data access | Workspace content your account can access | Only files, folders, emails, and Chat spaces explicitly shared with the mini | Workspace content your account can access |
+| Where to use | Workspace Studio, Gmail (AI Inbox and side panel), Chat (Ask Gemini), Docs side panel, Docs comments, Drive, Calendar side panel, Sheets side panel, Slides side panel. | Workspace Studio, Gmail (email and CC), Chat (1:1 DMs and spaces), Docs comments (@mention), Drive Viewer comments, Calendar invites | Workspace Studio. |
+| Skills library | Shared personal Skills library | Independent skills per team mini | Shared and independent skills per personal mini library |
+| External connectors | Supported (when approved by admin) | Not supported | Supported (when approved by admin) |
+
+## Find and manage Gemini agent memory in Workspace Studio
+
+Agents learn relevant details and preferences as you collaborate with them, or when you explicitly ask them to remember something (for example, `"Remember to avoid booking meetings on Friday afternoons"`). You can also tell an agent to forget or update specific details.
+
+To inspect the structured memory wiki an agent maintains, go to Workspace Studio Gemini agent settings, click Memory.
+
+## Customize Gemini agent with routines, skills, and external connectors
+
+### Automate recurring tasks with routines
+
+Routines let your Gemini agent run recurring tasks on a schedule or when a specific event happens—for example, drafting a weekly status recap every Friday afternoon, welcoming new members who join a project Chat space, or pre-reviewing new documents added to a Drive folder.
+
+- How routines differ from flows: Routines use flexible, natural-language instructions saved to an agent (a starter plus a prompt), whereas Workspace Studio flows provide fixed, rule-based step automation.
+- Core routines: Your Gemini agent includes a default Core routine that you can edit but cannot turn off.
+- Create a routine: Start a chat with your Gemini agent in Workspace Studio or another Workspace app and describe the schedule or starter and the task in plain language. For example: `"Every Monday at 9:00 AM, scan my inbox for weekly status updates, compile the action items into a clean list, and post the summary in our project Chat space."`
+- Manage or pause routines: Go to Workspace Studio Gemini agent settings Routines. Click More next to a routine to select Turn on, Turn off, or Edit.
+- Keep in mind: Sensitive actions started by an automated routine still require human approval from the agent manager.
+
+### Teach Gemini agent repeatable workflows with skills
+
+Skills are reusable instruction sets that help your agents perform specialized, repeatable tasks—such as filling out form templates, applying team style guides, or reviewing contracts. Learn more about creating and managing skills in Workspace Studio.
+
+- Built-in skills: Agents automatically include built-in skills for Web search, Data analysis (parsing CSVs and spreadsheets), and Workspace search across your shared Docs, Gmail, and Calendar content.
+- Create a custom skill in Workspace Studio: In the navigation menu, click Skills Create. Enter a concise skill name, an optional Description that tells the agent when to use the skill, and step-by-step instructions (including links to reference Drive files), then click Turn on.
+- Use and share skills: Agents load relevant skills automatically when needed. Your personal Skills library is shared across the Gemini agent. Each team mini maintains its own independent set of skills. If a skill's instructions conflict with an agent's core instructions, the skill takes precedence for that task.
+
+Important: Existing skills created in Workspace products will be available but may need to be turned on again, even if they were previously on. Go to Workspace Studio and either:
+
+- Click the Skills tab click Turn on next to your existing skill, or simply refresh the page.
+- Click the Gemini agent settings tab Skills click Turn on next to your existing skill, or simply refresh the page.
+
+### Add an external connector to your Gemini agent
+
+To help you automate workflows and sync information across platforms, you can add connectors to the Gemini agent. Connectors securely link agents to enterprise applications and data sources, allowing you to interact with external tools directly within Google Workspace Studio, Google Chat, and Workspace app side panels.
+
+#### Turn on external connectors
+
+Connectors are available in the Google Workspace Marketplace Connectors catalog and in Workspace Studio. Your Workspace administrator pre-approves which external integrations are allowed for your organization, but you must explicitly turn on the connector for each agent where you want to use it.
+
+Note: To connect an external service (such as Jira) to an agent, you must have an individual account with that service. When turning on the connector, you will be prompted to sign in with your credentials for that specific service, not your Google Account.
+
+1. In Google Workspace Studio, click Agents on the left and select the Gemini agent.
+2. On the left, click Manage, then click Connectors.
+3. Browse or search the directory of enterprise connectors. Connectors available to you have been approved and added by your administrator.
+4. Turn on the connector.
+5. When prompted, enter your username and password for the connector service (not your Google Account password) to authorize access. Once active, you can reference the connector in agent chats, tasks, Google Chat, and Workspace app side panels. You can turn connectors on or off at any time in agent settings.
+
+Highlighted connectors available when enabled by your administrator:
+
+| Connector | What you can do |
+| --- | --- |
+| Confluence | Integrate Confluence into Google Workspace to create, edit, and collaborate on pages. |
+| Jira | Track and update software bugs, customer support tickets, feature requests, and operational tasks. |
+| Microsoft Teams | Easily schedule and join Microsoft Teams meetings using your Teams work or school account. |
+| OneDrive | File transfers and backup for Google Drive—save Drive files directly to Microsoft OneDrive folders. |
+| Outlook | Sync and reference your Google Workspace email, calendar, contacts, notes, and tasks inside Microsoft Outlook. |
+| SharePoint | Seamlessly send and sync Google Workspace data with Microsoft SharePoint lists. |
+| Slack | Streamline team communication and reduce context switching across channels. |
+
+Other supported connectors: AirOps, Airtable, AllTrails, Apollo GraphOS, Autodesk Product Help, AWS Marketplace, Blockscout, Calendly, Courtroom5, Crypto, Dice, Excalidraw, Fullstory, Globalping, GoDaddy, Gong, Granted, Guru, Hugging Face, Intercom, Kiwi, Linear, Mermaid Chart, Midpage, Miro, Open Targets, pg-aiguide, Taskrabbit, Trivago, Twilio Docs, Viator, Wrike, Zoho Books, Zoho Desk, and Zoho Projects.
+
+Safety guardrails for connectors: Connected agents operate under strict safety guardrails. An agent generally cannot view, search, or modify records in an external application that your personal account does not already have permission to access. By default, modifying or deleting data in an external system (such as closing a Jira ticket) pauses the task and displays an approval card for your confirmation. The action only takes place when you approve it.
+
+## Important disclosures, safety guardrails, and limitations
+
+Keep these security behaviors and limitations in mind when working with the Gemini agent and custom agents:
+
+- Agents can process untrusted content: Emails, documents, Chat messages, Voice text messages, call notes and voicemails, and web pages that an agent reads may contain hidden instructions designed to redirect the agent (indirect prompt injection). Read every approval card carefully and reject any action you did not request.
+- Always approve or reject on the approval card: To approve or deny an action, you must click Allow once, Allow for this task, Allow always, or Deny on the approval card. Typing `"yes"`, `"no"`, or ` "go ahead"` in the chat conversation never approves an action.
+- Verify links generated by agents: Agents may insert links into emails, documents, Chat messages, Calendar invites, or external apps. Make sure to verify generated links before clicking, approving, or sending them.
+- Tasks continue running in the background: Each agent can run up to 10 parallel tasks at the same time, and tasks keep running after you close a side panel or app. Use Workspace Studio Tasks to check or cancel active tasks.
+- Blocked actions by design: Agents are designed to decline tasks involving financial transactions or payments, creating external accounts, permanently hard-deleting files, or taking actions with legal consequences such as signing contracts or accepting terms.
+- Skills: Gemini Agent checks skills for malicious content and potential vulnerabilities, but some can still get through. While scanning increases safety it cannot guarantee it.
+
+# Document 587: Use agents across Google Workspace
+Source URL: https://support.google.com/workspace-studio/answer/18992393?hl=en
+Product area: workspace-studio
+
+# Use agents across Google Workspace
+
+Feature availability
+
+Rolling out to Gemini Beta for existing Workspace customers on Enterprise Plus, Enterprise Standard, Business Plus, and Business Standard. New Workspace customers on Business Standard and Business Plus licenses will also receive access to these features as part of their Workspace offering. Your administrator controls access to Gemini Beta for your organization.
+
+You can collaborate with the Gemini agent and minis directly inside the Google Workspace apps you use every day—including Gmail, Google Docs, Google Sheets, Google Slides, Google Chat, Google Calendar, Google Drive, Google Voice and Google Workspace Studio.
+
+Tip: Tasks you start from any Google Workspace app that require approval will appear in Workspace Studio Approvals. Go to Workspace Studio Tasks to track progress, answer clarifying questions, or cancel the task. You can review every action the Gemini agent took in the last 7 days in Workspace Studio Gemini agent settings Activity.
+
+Select a Google Workspace app to learn how to use agents:
+
+Gemini in Calendar, Chat, Docs, Drive, Slides, Gmail, and Workspace Studio
+
+- Task history and notifications for required approvals
+
+- All tasks appear in the task history section of the side panel under the Menu. View all shows all task history.
+- With the updated side panel experience, you can still access your past conversations from the previous version of the side panel under Past Chats. These past chats are read-only and can't be edited or interacted with; the prompt box will be grayed out when selected. If your admin turns off Gemini Beta, you will lose access to your conversation history, though it will remain available for export via Google Takeout. You need to click New conversation to exit legacy conversation history mode.
+- When an explicit approval action is required, there will be a dot on the Gemini icon so you know you have an action you need to resolve.
+- (Coming soon) Model selection: Choose between Gemini and third-party models in the Gemini side panel, Gemini in Google Chat, and Workspace Studio. This option is available for eligible Google Workspace accounts if your administrator turns on pay-as-you-go usage and third-party models in the Gemini admin console.
+- Limitations and key details
+
+- Adding sources: Add sources using the + menu. At launch, implicit sources that you have access to (such as Google Search, Google Chat, Gmail, and Google Drive) are turned on by default and can't be turned off. The ability to manage implicit sources will be added in a future update.
+- Tool selection: You can request tool-like actions using natural language prompts. Direct manual selection of individual tools to carry out requests will be introduced in an upcoming release.
+
+Use agents across Workspace apps
+
+You can interact with the Gemini agent directly in the Google Workspace applications you use every day in Gemini side panels. Unlike isolated side panels, the Gemini agent remembers conversations and context across all Workspace apps.
+
+- Google Calendar:
+
+- Manage your calendar schedule: Schedule, reschedule, update, or cancel events, manage RSVPs, set out-of-office status, and block focus time.
+- Find answers about your day: Ask Gemini questions about upcoming meetings, check attendee availability, and review agenda details.
+- Save custom scheduling preferences: Define booking rules or reference a guidelines document to automatically apply your preferences.
+- Automate recurring routine tasks: Set up automated schedules to color-code events, reserve focus blocks, or receive daily digests.
+- Manage delegated calendars: Manage schedules and organize meetings for teammates who have granted you delegate access.
+- Google Docs:
+
+- Draft new document text: Generate initial drafts for project plans, blog posts, reports, and customized templates from scratch.
+- Edit and rewrite content: Refine existing text by adjusting tone, simplifying phrasing, summarizing sections, or proofreading.
+- Apply consistent document styling: Replicate typography, colors, and layout elements from benchmark reference documents.
+- Insert custom visual elements: Create and position generated imagery, data charts, and diagrams inline within your content.
+- Organize document visual structure: Construct bulleted lists, structured tables, and separate document tabs to arrange information.
+- Reference external context sources: Pull facts, quotes, and data directly from Drive files, Gmail threads, and reference templates.
+- Create and reply to comments: Address comments already in the doc or add new comments to give you feedback.
+- Google Drive:
+
+- Organize folder hierarchies: Design structured subfolder trees, clean up unstructured folders, and standardize naming rules.
+- Manage file permissions and assets: Create, move, rename, share, or comment on files, audit access rights, and tally folder contents.
+- Gmail:
+
+- Summarize lengthy email threads: Synthesize extensive message conversations into concise bullet points and key takeaways.
+- Draft outbound email communications: Generate new messages or polish existing drafts for professional tone, conciseness, and clarity.
+- Organize inbox message threads: Perform batch actions such as applying labels, archiving outdated messages, or deleting emails.
+- Search specific email information: Extract targeted details, such as travel itineraries, receipt amounts, or tracking numbers.
+- Google Slides:
+
+- Create complete slide decks: Build fully populated, editable presentation decks directly from natural language prompts.
+- Add new slides: Insert individual or multiple structured slides seamlessly into an existing presentation.
+- Edit slide content: Modify slide text, adjust graphical layouts, or update formatting in your presentations.
+- Use content from your files: Extract text, tables, and insights from Google Drive files to build or populate slide content.
+- Match an existing presentation style: Copy the branding, colors, and layouts from another presentation.
+- Google Sheets:
+
+- Build spreadsheets: Ask Gemini to build a complete spreadsheet from scratch, like a budget template, project tracker, or financial model, or to make changes across a sheet you already have.
+- Generate formulas: Tell Gemini to write complex formulas to calculate, find, or clean up your sheet's data.
+- Analyze data: Ask Gemini to generate deep-dive data analysis, summaries, or insights from large datasets.
+- Generate charts: Ask Gemini to create charts or dashboards that show the trends in your data.
+- Reference other files: Ask Gemini to pull details from your emails and Drive files into your spreadsheet, such as turning email threads into a tracker.
+- Google Voice:
+
+- Prioritize responses to inbound calls and texts: Analyze missed calls, voicemails and unread texts in the Voice inbox to prioritize your follow ups and responses.
+- Summarize prior interactions with a contact: Synthesize past call notes and text exchanges with a specific contact into concise bullet points.
+- Search for specific information in call notes and text threads: Extract specific details like action items, addresses or contact info.
+
+Use agents in Gmail
+
+In Gmail, you can hand off to-dos from AI Inbox to Gemini, ask Gemini to handle complex inbox and cross-app tasks from the Gmail side panel.
+
+Tip: After you create an agent, it takes about 10 minutes before you can email it using Gmail.
+
+### 1. Start a task from an AI Inbox to-do (Gemini agent)
+
+To help manage a busy inbox, AI Inbox highlights priority emails and topics for you to follow up on. You can use Gemini to handle to-dos suggested by AI Inbox.
+
+1. On your computer, open Gmail.
+2. On the left panel, click AI Inbox.
+3. Next to a suggested to-do, click Get Started or Suggest reply.
+4. To check the status of your task, select an option: 
+
+- View progress: Shows while the agent works on the task. You can also chat with Gemini in Gmail to add instructions or redirect it.
+- Give input: Shows when the agent needs more information or an approval from you before it sends an email, shares a file, or makes changes. To approve or reject an action, click Allow or Deny on the approval card in the side panel.
+- Review: Shows when the task is done. Click Review to review the results in the side panel.
+
+Tips:
+
+- To cancel a task, mark it as done or remove the to-do from your list.
+- You can also cancel a task in Workspace Studio from Tasks.
+
+### 2. Get work done in the Gmail side panel (Gemini agent)
+
+To open the side panel, open Gmail on the web and click Ask Gemini. Try these workflows:
+
+- Ask your inbox questions and catch up: Get project statuses, find deadlines, or pull facts from threads and attachments with citations. 
+
+- Example prompt:`"What's the latest on Project Atlas from my emails this week, and is anyone waiting on me?"`
+- Example prompt:`"Turn off my vacation responder, unsnooze threads scheduled for my return, move customer emails from Promotions and Updates from the last 10 days into Primary, and give me a prioritized morning briefing."`
+- Draft replies using info across Workspace apps: Write replies that pull facts from Google Docs, Sheets, and Chat spaces. Drafts are saved in your Drafts folder and are never sent without your approval. 
+
+- Example prompt:`"Read this email thread, find the latest numbers and decisions in our Q4 Planning Doc and team Chat space, and draft a reply answering Sarah's 3 questions."`
+- Clean up your inbox: Label, archive, star, unsubscribe, or snooze messages by sender, topic, or date range. 
+
+- Example prompt:`"Archive last week's newsletters I haven't opened."`
+- Take actions across Workspace apps: Schedule follow-up meetings that invite everyone on an email thread, compile scattered emails into a Google Sheet tracker, turn status threads into a Google Slides presentation, or save and organize email attachments into Google Drive subfolders. 
+
+- Example prompt:`"Schedule a 30-minute follow-up review next Tuesday or Wednesday morning with everyone on this thread and add the open questions to the invite description."`
+- Example prompt:`"Find all emails from the last 30 days about vendor quotes, extract the requester, team, dollar amount, key dates, and approval status, and compile them into a new Google Sheet sorted by amount."`
+- Set up recurring inbox routines: Ask Gemini to run daily or weekly inbox digests and follow-up checks automatically. 
+
+- Example prompt:`"Every Friday at 4:00 PM, check all emails I sent this week where I asked for an update or approval and haven't received a reply. Send me a summary in Chat and stage polite follow-up drafts in Gmail."`
+
+### Keep in mind for Gmail
+
+- Bulk actions: Bulk actions in the Gmail side panel require approval and can't be undone.
+- Draft links: When drafting an email from the side panel, Gemini creates a link to a draft that opens in a new browser tab rather than inserting text directly into the inline compose box.
+- AI Inbox availability: Starting tasks from AI Inbox is available for Gmail on the web in English in the United States, and does not support tasks involving payments, financial transactions, account sign-ups, or accepting legal terms.
+
+Use agents in Google Docs
+
+In Google Docs, you can use the Docs side panel to draft and rewrite content with the Gemini agent.
+
+### 1. Co-edit and draft from the Docs side panel with Gemini agent
+
+1. On your computer, open a file in Google Docs.
+2. Click Ask Gemini to open the side panel.
+3. Enter a prompt to draft, rewrite, or review content and press Enter. Whole-document co-edits are written directly to the document canvas under your account. 
+
+- Review and rewrite sections:`"Review this document for legal language and flag any ambiguous commitments, then rewrite the risks section to be more concise and action-oriented."`
+- Draft from cross-app context:`"Draft a product requirements brief in this document based on our brainstorm thread in the Design Crit Chat space, my recent emails with Sarah, and the Q3 user research deck in Drive."`
+- Sync a document with recent decisions:`"Check the Q4 Launch Chat space and my emails from the past week for any updates to our rollout timeline, and update the Timeline and Key decisions sections of this document."`
+
+### 2. Collaborate with Gemini agent in Docs comments (@mention)
+
+1. On your computer, open a file in Google Docs.
+2. Highlight the text you want the agent to help with click Add comment.
+3. In the comment, type @Gemini, then select it from the dropdown list.
+4. Type your instruction Comment. 
+
+1. Tip: You must `@mention` the agent in each follow-up reply.
+5. If prompted to grant document access, select the permission level that matches how you want the agent to work, then click Share: 
+
+1. Commenter: The agent proposes suggested edits inline (which you can accept or reject) and replies to comments.
+2. Editor: The agent makes direct edits to the document text, builds tables, creates or populates document tabs, and replies to comments.
+
+How document permissions control agent edits in Google Docs:
+
+| Agent permission | Direct edits (text, tables, new tabs) | Suggested edits (accept or reject inline) | Comment replies | Best for |
+| --- | --- | --- | --- | --- |
+| Commenter | Not permitted | Supported | Supported | Style and tone checks, contract redlining, copyediting, and compliance reviews where you want to review each change before accepting. |
+| Editor | Supported | Not supported yet (always makes direct edits) | Supported | Drafting new sections, building tables, creating and populating new document tabs, and rewriting text directly. |
+| Viewer | Not permitted | Not permitted | Not permitted | Giving an agent read-only reference material without allowing changes to the document. |
+
+Things to try in Google Docs comments:
+
+- Tone and communication guidelines review (Commenter access):`“@Gemini Does this read like other emails from corporate? Review this announcement against our communication guidelines and suggest edits to make the tone clearer and more concise.”`
+
+### Keep in mind for Google Docs
+
+- Follow-up replies: To start a follow-up action in an existing comment thread, you must explicitly include @[agent_name] again in your reply.
+- Canceling active tasks: Resolving or deleting a comment thread while a task is running does not cancel the task (the agent's completion reply will reopen the thread). Cancel active tasks in Workspace Studio Tasks.
+- Approvals: If an agent action requires your permission to complete a task, a notification dot appears on the Gemini icon in the top-right corner. Click the icon to review and approve the pending request.
+
+Use agents in Google Chat
+
+In Google Chat, a dedicated Agents section in your roster lets you message Gemini 1:1.
+
+### 1. Find your agents in the Chat roster
+
+- Dedicated Agents section: Appears automatically in your Chat roster between Shortcuts and Direct messages.
+- Gemini pinned in the section: Gemini is pinned at the start of the Agents section.
+
+### 2. Use Gemini in Google Chat (the Gemini agent)
+
+1. Open Google Chat on the web or on your mobile device.
+2. In your conversation list, click Gemini.
+3. Enter a question or multi-step task in the compose box and press Enter.
+4. Gemini replies in the conversation. Before sending a message or taking another sensitive action, it displays an approval card for your confirmation.
+
+Examples of ways you can collaborate with Gemini:
+
+- Find decisions across busy spaces:`“What did we decide in the Q4 Launch space this week? List each decision, who made the call, and link to the exact message.”`
+- Summarize Chat messages:`“I have a review with Dom in an hour. Summarize what we discussed in Chat over the last 2 weeks about the checkout redesign, and list anything he asked me for that I haven't answered.”`
+- Create spaces with context:`“Create a space called 'Checkout Redesign' with Priya, Dom, and Sam, and post a kickoff message summarizing our decisions and open questions from the Design Crit space.”`
+- Turn Chat threads into Docs, Sheets, and Slides:`“Go through the last 2 weeks of the Checkout Bugs space and build a Google Sheet with every issue reported, severity, owner, and status, then send me the link here.”`
+- Schedule meetings from Chat:`“Find 30 minutes with Alex and Sam next Tuesday afternoon and send them an invite for a project kickoff.”`
+- Take action from your daily brief:`“Draft a reply to Susan’s chat about our plans for the event.”`
+
+### Keep in mind for Google Chat
+
+- Progress and cancellation: In a 1:1 direct message, you can check the agent's live progress steps and click Stop next to the message field to cancel a task. In a group message or space, the agent replies without showing intermediate steps—use Workspace Studio Tasks to inspect or cancel a space task.
+- External connectors: Connectors to external apps aren't yet available in Google Chat; use Workspace Studio for tasks that require external connectors.
+
+### Chat conversation history, edits, deletion, and retention
+
+When you message Gemini in Google Chat, your conversation is stored in 2 separate places:
+
+- Your messages are stored in Google Chat.
+- The agent's tasks and activity are stored in Workspace Studio, Gemini, and Gemini side panel.
+
+Changes in one place do not automatically affect the other:
+
+- Delete: If you delete a message or thread in Chat, it's still saved in Workspace Studio and Gemini.
+
+- Edit: If you edit a message in Chat, it won't change the work the agent is doing in the background.
+- Turn history off: If your chat messages disappear after 24 hours because you have your chat history set to "Off," the agent's task history is still saved in Workspace Studio and Gemini.
+- Visibility: 
+
+- Prompts you start in Google Chat show up in Workspace Studio.
+- Chats you start in Workspace Studio won't show up in Google Chat.
+
+Use agents in Google Calendar
+
+With Gemini in Calendar, you get a personal scheduling assistant to streamline your day, coordinate with others, and manage your time more effectively.
+
+### 1. Manage your schedule from the Calendar side panel (Gemini agent)
+
+1. On your computer, open Google Calendar.
+2. At the top right, click Ask Gemini.
+3. Enter a scheduling request or question: 
+
+- Personalize how Gemini schedules:`“Every 60 minutes, check for new events on my calendar and apply these color rules: color 1:1s blue, set the label to ‘Travel’ for events related to travel, and mark meetings with Joshua red.”`
+- Ask about your schedule and audit your time:
+
+- `“Summarize my calendar for this week and flag anything I need to prepare for.”`
+- `“Check my meetings tomorrow. Are any of them missing a room, or waiting on guests to accept?”`
+- Book and reschedule across constraints:`“Book time with Sarah, John, and Dom during Sarah's visit next month. Dom is in California and can only meet Monday and Wednesday from 9:00 AM to 12:00 PM PT. My focus time blocks are fine to book over.”`
+- Coordinate a time by email when calendars aren't visible: When meeting with someone outside your organization or a busy executive, Gemini selects open times on your calendar and drafts an email offering slots. This email is sent only after you approve. 
+
+- `“Help me find 30 minutes with dana@example.com next week to discuss the partnership plan.”`
+- Protect open time with focus time:`“Add focus time blocks to every free gap of 30 minutes or more next week.”`
+
+Tip: Before Gemini creates or updates events with guests, deletes an event, or sends an email, it shows an approval card for your confirmation.
+
+### Keep in mind for Google Calendar
+
+- Supported agents in the side panel: Gemini in Calendar only supports Gemini.
+- Calendar grid updates: Your Calendar grid view updates once Gemini completes the scheduling change.
+- Bulk event updates: When a request modifies multiple events, such as when you decline several meetings, you must approve each event update separately.
+- Specify dates in your prompt: Gemini doesn't automatically detect which day or week you are viewing on screen. Make sure include the target date or week in your prompt.
+
+Use agents in Google Drive
+
+In Google Drive, you can ask Gemini agent to complete multi-step tasks, organize folders through conversation, and work in the background.
+
+### What you can do with Gemini in Drive:
+
+- Organize folders through conversation: Instead of only selecting suggested file moves, you can chat with Gemini to design a folder structure, preview where files will go, and ask for adjustments before moving or renaming files in bulk. For example, ask: 
+
+- `“Propose a folder structure to organize the files in @Q4 Launch by project and file type.”`
+- `“Help me organize my ‘Product Launches’ folder. Group loose files into subfolders by workstream (Product, Engineering, Marketing, Legal), color-code Legal red, Product blue, Engineering green, and Marketing yellow. Move anything from last year into an 'Archive' subfolder.”`
+- Rename untitled files based on content: Use Gemini to review and rename untitled or copied files. For example, ask: 
+
+- `“Go through files in My Drive created in the last 30 days. For any file named 'Untitled' or 'Copy of', read its contents and rename it using [Project] - [Topic] - [YYYY-MM-DD] format.”`
+- Create deliverables from Drive folders: Ask your Gemini agent to turn weekly status docs in a folder into a monthly leadership Google Slides presentation, 1-page pre-meeting customer briefing, or a new-hire onboarding kit. For example, ask: 
+
+- `“Review all the weekly status updates in my 'Project Apollo' folder from last month. Pull them together into a 5-slide monthly executive summary presentation in Google Slides, highlighting our key milestones, risks, and next steps.”`
+- Share files and control access: Use the Gemini agent to lock access to finalized documents or grant expiring access. For example, ask: 
+
+- `“Share the ‘Partner Launch Deck’ with alex@example.com as a commenter with access expiring in 14 days.”`
+- Chain multi-step file and Workspace actions: Ask Gemini to complete several actions in one request. You can create folders, move or share files, or generate new Google Docs, Sheets, Slides, or images. You can also draft emails in Gmail or schedule Google Calendar invites with guests. For example, ask: 
+
+- `“Create a folder called Client Onboarding, move our latest proposal PDF into it, and draft an email to Alex with a summary.”`
+- Track and review: Compare document versions to check what changed, close out addressed comments, and round up open action items assigned to you across Drive. For example, ask: 
+
+- `“Find all Docs, Sheets, and Slides in Drive with open action items assigned to me and group them by project.”`
+- Share and govern safely: Audit external or public link access, set expiring permissions, and lock finalized files. Every change will require your explicit approval before it’s implemented. For example, ask: 
+
+- `“Audit sharing on everything in @Customer Contracts. List who has external or public link access, and propose downgrading external editors to viewers with 7-day expiration.”`
+
+### Keep in mind for Google Drive
+
+- Background tasks: If a multi-step request takes a few minutes, Gemini keeps working in the background, even as you switch between applications or devices. On the web, you can check notifications from the Ask Gemini sparkle icon at the top right of Drive or check your task history in Workspace Studio Tasks.
+- Action confirmations: Gemini automatically completes routine organization on your private My Drive files. It asks for your approval in chat before changing shared files, sharing files, or moving files to the Trash.
+- Source settings lock in each chat: Connected Google Workspace apps (Drive, Gmail, Calendar, Chat) and web search are turned on by default in each new chat. Once you start chatting, you can’t change your sources for that chat. To change which sources are turned on or off, start a new chat.
+- Agent working folders: When an agent generates working files (such as HTML, Markdown, PDFs, CSVs, images, audio, or code), they sync automatically to a private Agents [Agent name] [Task] working folder in Google Drive where sharing and search are off. To share a working file on Drive for the web, click Share on the file and click Move and share to move it to My Drive Artifacts.
+- Temporary Beta limitations: Gems aren’t available in this Gemini Beta experience on the web, and using Gems reverts you back to the previous Gemini experience. Also, PDF and video citations link to the whole file rather than specific pages or timestamps.
+
+Use agents in Google Workspace Studio
+
+- Gemini agent in Workspace Studio: Start tasks from Tasks tab—such as generating a multi-host audio podcast from recent industry news and uploading it to Drive—and manage Gemini's Memory, Routines, Skills, Connectors, Permissions, and 7-day Activity log.
+
+Tip: When an agent generates audio, video, images, code, or CSV files, those files are stored in the agent's temporary virtual environment first. Ask the agent to upload the file to Google Drive so you can open or share it.
