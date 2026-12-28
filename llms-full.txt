@@ -86425,3 +86425,97 @@ Starting today, Helium is rolling out globally across our developer, enterprise,
 - For Fairwind partners: Starting December 23, approved Fairwind Program accounts can access Helium for cyber in Gemini for business via the API with CodeMender and Wiz Red Agent access coming soon. To apply for the Fairwind Program, contact your Google Cloud account team.
 
 In the Gemini app, free users will get access to Gemini Helium via auto model selection when it’s the appropriate model for the prompt. Learn more.
+
+# Document 589: Bringing the Gemini agent to businesses everywhere
+Source URL: https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/
+Product area: google-ai
+
+# Bringing the Gemini agent to businesses everywhere
+
+Published December 9, 2026. Author: Sundar Pichai, CEO of Google and Alphabet.
+
+We’re expanding access globally on web and mobile, with new capabilities for the work teams do every day.
+
+We've shipped four Gemini 4 models in rapid succession, giving developers, enterprises, and consumers purpose-built frontier-level intelligence, with Neon hitting the sweet spot of frontier reasoning at high speed and lower cost.
+
+In particular, the feedback on Neon has been super strong, crossing 100 trillion tokens 50% faster than our previous models. Led by Neon, Gemini 4 models are driving momentum across our products and platforms: Antigravity daily active users are now up over 60% and growing, AI Mode in Search is running on Neon and more. Yesterday we announced Nano Banana 3, our latest and greatest image generation model. And the week/month/year isn’t over yet.
+
+In addition to model progress, we’re seeing exciting momentum with agents. Agentic coding has accelerated at a terrific speed: over a four-week period using a Gemini 4 model in Google Antigravity, engineers at Google saw a 35%+ rise in code submissions alongside a 30% drop in rollbacks. That agentic acceleration is happening now with enterprises and consumers: nearly 90% of the Fortune 100 uses Gemini, and across all of our AI services, we have sold more than 100 million seats for knowledge work.
+
+What we’re seeing — both across enterprises and the 1 billion people using our Gemini app — is a shift from wanting Gemini to know things to wanting Gemini to do things. In October, we introduced the Gemini agent for business: a single, universal agent for work that has all of your business context and answers your questions, handles your knowledge work, creates your images and media, and writes and runs code, all from a single prompt box. It is connected to your personal workflows, your systems of record, and your enterprise controls.
+
+We started with enterprise because it’s so important to meet the high bar for security, governance, privacy and controls. The early customer feedback has been very strong, and starting today, we're expanding access globally with new capabilities for the work teams do every day. You'll also see us bringing a new personal agent experience to consumers soon.
+
+A few things I would highlight about the new Gemini agent available to businesses today:
+
+## Find it where work actually gets done.
+
+Today, we're bringing the Gemini agent directly into Google Workspace, including Gmail's AI Inbox, where a single click kicks off multi-step work, like drafting replies, pulling data into Sheets, or coordinating schedules with your permission. It also connects directly across Jira, Microsoft 365, Salesforce, ServiceNow, Slack and more.
+
+## It’s grounded in your data, right where it lives.
+
+The Gemini agent connects directly to your company's data across BigQuery, business apps, and other clouds, without moving files or paying extra transfer fees.
+
+In preview today, teams can query Databricks and Snowflake in plain language. With Knowledge Catalog enabled by default in preview, the agent understands your business context and sees only authorized records—delivering answers nearly 4x more accurate, with up to 33% lower latency and up to 75% less token use.
+
+## “Minis” help scale productivity.
+
+So many tasks that teams do are repeatable. The Gemini agent introduces specialized coworker agents, called “minis,” in preview today. They can help with tasks like onboarding, weekly pipeline reports, or launch readiness, with no custom code required. Personal minis act as private extensions of your own workflow, while team minis handle continuous coordination work across teammates and systems. You can give them access to the knowledge that is required to get the task done.
+
+Both personal and team minis have their own identity, and team minis have their own Workspace accounts that allow them to collaborate across teams.
+
+## We’re giving customers more choice.
+
+We also know no single model fits every job. In addition to our Gemini 4 family of models, your administrator can opt to also include Anthropic Claude Opus 5.5 and Claude Sonnet 5.5 today, with OpenAI models rolling out inside the Gemini agent in preview next week. Once live, Google Cloud will be the only hyperscaler to offer the three leading closed source frontier models within a single, unified enterprise AI platform. In addition, we're launching over 20 open-standard partner integrations and bringing Salesforce Data 360, Slack, and Tableau into Gemini for business.
+
+## Customers are building with it already.
+
+Since bringing Gemini agent to select customers in October, we’re starting to see the possibilities. Teams at Deloitte Consulting LLP and Pyl.Tech are turning days-long go-to-market and proposal workflows across Outlook, HubSpot, and Drive into automated tasks that finish in minutes or overnight.
+
+Meanwhile, Logitech is onboarding minis like new teammates with their own inboxes and seats in team chats, and AirAsia Next connected Gemini across BigQuery, its code repositories, and Workspace in days to turn live data into engineering fixes and ready-to-share reports.
+
+Read more from Google Cloud CEO Thomas Kurian on the Cloud blog, and get details on the Gemini agent inline in Workspace in the Google Workspace blog.
+
+# Document 590: Google AI announcements from November 2026
+Source URL: https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/
+Product area: google-ai
+
+# The latest AI news we announced in November 2026
+
+Published December 3, 2026. Author: News from Google Team.
+
+Here’s a recap of some of our biggest updates from November, including the launch of Gemini 4 Neon, Carbon, and Hydrogen.
+
+For more than 20 years, we’ve invested in machine learning and AI research, tools, and infrastructure to build products that make everyday life better for more people. Teams across Google are working on ways to unlock AI’s benefits in fields as wide-ranging as healthcare, crisis response, and education. To keep you posted on our progress, we're doing a regular roundup of Google's most recent AI news.
+
+Here’s a look back at some of our AI announcements from November.
+
+This month’s headline belongs to our expanding Gemini 4 series, as we introduced Gemini 4 Neon, Carbon, and Hydrogen. Engineered to balance rapid execution with deep reasoning, these models tackle everything from complex coding and autonomous security workflows to fast, everyday task completion. We also added new creative and spatial frontiers with real-time world generation in Genie 4 and extended video creation in Gemini Omni 1.2 Flash. Across our consumer ecosystem, Gemini is making daily routines simpler — powering richer responses in Search, virtual tasks in Google Workspace, and hands-free convenience on Pixel 10, Apple CarPlay, and our new intelligent eyewear. To cap it all off, we marked critical breakthroughs in science and infrastructure, expanded our eighth-generation TPU lineup, and showed how we’re accelerating disease research with AlphaGenome.
+
+Move faster on complex work with Gemini 4 Neon. Our newest model pairs frontier-level intelligence with fast end-to-end task completion, helping you handle coding, deep research, and scientific workflows without waiting on slower systems. Backed by a 1 million-token context window, Neon processes dense files like spreadsheets, PDFs, and high-resolution images with unmatched precision. It’s rolling out now through the Gemini API in Google AI Studio, Gemini for Google Workspace, and in the Gemini app and Google Antigravity for Google AI Pro and Ultra subscribers.
+
+Put Gemini 4 Carbon to work on your toughest projects. Gemini 4 Carbon — our most powerful model that helps on your hardest long-horizon projects and deep research — is now available for developers, enterprises, scientists, and consumers alike. Developers can start building with Carbon across Google AI Studio and Android Studio, alongside a new /swarm preview in Google Antigravity to coordinate a team of collaborative agents from a single prompt. If you are looking for inspiration, discover what five builders are already creating with Gemini 4 Carbon.
+
+Bring cutting-edge intelligence to everyday work with Gemini 4 Hydrogen. Designed for speed and efficiency in everyday coding and agentic workflows, Gemini 4 Hydrogen delivers significant leaps in both speed and intelligence, outperforming other models in its class across many developer and enterprise workflows. For those shipping software, Gemini 4 Hydrogen speeds up everyday coding, debugging, and live web prototyping across four configurable thinking levels — running solo or right alongside frontier models like Carbon.
+
+Step inside interactive worlds with Genie 4. We’re opening access to Genie 4, our real-time world generation model, for eligible Google AI Ultra subscribers through an updated Project Genie experience. Now you can steer environments on the fly with natural-language prompts — changing the weather, adding characters, and hearing adaptive native audio — team up with the new Project Genie agent, and share your creations in a community gallery. Plus, developers can build with Genie 4 in the Gemini API and Google AI Studio to generate continuous 720p worlds at 24 frames per second from text prompts or reference images.
+
+Generate longer, more consistent AI videos with Gemini Omni 1.2 Flash. Now generally available across the Gemini API and Gemini for Google Workspace, Gemini Omni 1.2 Flash introduces native 15-second video creation, stronger visual consistency, and multi-turn conversational editing — all at a 30% lower cost. You don’t need to be a developer to try it, either: anyone with a Google account or Workspace subscription can generate up to three 15-second Omni 1.2 Flash videos per month in Google Vids at no cost.
+
+Navigate nuanced and multi-step questions with ease with Gemini 4 Hydrogen in Search. In our biggest model upgrade to Google Search yet, Gemini 4 Hydrogen is available globally. By more deeply understanding your intent (hard-to-understand typos and all) and improving query fan out, Search now delivers richer, even more visual responses complete with helpful charts, tables, and a broader range of direct links to explore further.
+
+Hand off everyday chores to Gemini. Using Gemini 4 Hydrogen, Tasks in Gemini is now rolling out free of charge across the U.S., Japan, Korea, Canada, Australia, and India — with new features in the U.S., like the ability for Gemini to make calls and payments on your behalf, to help you get more done. In the U.S., you can also connect Google Wallet to Gemini for personalized spending and budgeting insights, while 66 new regional voices are rolling out in the Gemini app on Android and iOS so conversations sound more natural and familiar.
+
+Take the stress out of holiday travel and errands with Ask Maps. New Ask Maps features help you design road-trip itineraries, book local appointments, and search your saved lists for places with immediate openings. We’re also expanding Ask Maps to more than 30 countries across Europe, and if you’re ticking off your gift list along the way, Google’s AI shopping tools make it easy to track price drops and find the best deals.
+
+Pre-order our new intelligent eyewear with hands-free Gemini. Designed in collaboration with Gentle Monster and Warby Parker and engineered by Samsung, our lightweight intelligent eyewear collections are now open for pre-order ahead of their December 10 arrival. Featuring a 12-megapixel camera and up to nine hours of battery life, the frames bring Gemini right into your day for real-time translations, directions, and visual help on the go. We’re also sharing how we’re designing intelligent eyewear with privacy protections built in for both wearers and bystanders — including an outward LED indicator light, automatic face redaction, and a physical power switch.
+
+Get new helpful features on Pixel 10 with our November Pixel Drop. Our latest Pixel Drop brings Gemini Intelligence to Pixel 10 — unlocking Rambler to turn spoken thoughts into polished messages, proactive suggestions when you need them, and multi-step task help for everything from ordering takeout to booking a ride — alongside custom widgets, HiLight alerts in Google Messages, and the new Pixel Tag. It’s part of a broader rollout bringing Gemini Intelligence and expanded capabilities to more Android devices, including Motorola’s new motorola signature 27.
+
+Chat naturally with Gemini Live on Apple CarPlay. Gemini Live is now available on Apple CarPlay so you can make the most of your daily commute without taking your eyes off the road. Use your voice to catch up on emails, review your calendar, practice for an upcoming presentation, or brainstorm creative ideas in natural, hands-free conversation.
+
+Keep improving what you ship with Stitch Loop. A new experiment from Google Labs, Stitch Loop is an always-on product agent built to help lean teams maintain and evolve software after launch. By connecting directly to your codebase and live metrics, it works around the clock to spot bugs, surface security fixes, boost performance, and open pull requests ready for your review.
+
+Power demanding agentic workflows with our newest TPUs. Marking four new TPU systems in a single year, we’ve expanded our eighth-generation portfolio with TPU 8tx for hardware-level confidential inference and TPU 8i Max for massive context windows. Joining TPU 8t for large-scale training and TPU 8i for real-time reasoning, the full lineup delivers specialized infrastructure for every stage of demanding agentic workloads, backed by broader PyTorch and open-source ecosystem support.
+
+See how AI genome mapping is helping scientists decode disease. With 3 billion base pairs in the human genome, pinpointing which single DNA change drives a genetic disease can feel like finding a needle in a haystack. Our new model AlphaGenome 2 predicts how DNA sequences and their variations impact specific human cell types, giving scientists a powerful new tool to uncover the cellular drivers of disease. In our latest Ask a Scientist feature, Google DeepMind’s Žiga Avsec explains how the AlphaGenome technology works.
