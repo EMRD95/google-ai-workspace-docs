@@ -135,7 +135,7 @@ Regular maintenance should:
 - update `llms-full.txt` and this README together
 
 Last corpus update: 2026-12-31.
-Last maintenance check: 2027-01-01.
+Last maintenance check: 2027-01-02.
 
 ## Usage
 
